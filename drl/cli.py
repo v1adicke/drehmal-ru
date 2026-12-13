@@ -543,6 +543,11 @@ def cmd_fix(args):
 
 
 def main(argv=None):
+    for s in (sys.stdout, sys.stderr):  # Russian messages on a console of another code page (Windows)
+        try:
+            s.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
     ap = argparse.ArgumentParser(prog="drl", description="Drehmal Russian localization tool")
     ap.add_argument("--version", action="version", version=f"%(prog)s {version()}")
     sub = ap.add_subparsers(dest="cmd", required=True)

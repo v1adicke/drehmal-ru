@@ -111,6 +111,8 @@ def rerun(game, tag):
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):  # Cyrillic paths and messages on a Windows console
+        stream.reconfigure(encoding="utf-8", errors="replace")
     what = sys.argv[1]
     if what == "modpack":
         modpack(sys.argv[2])
