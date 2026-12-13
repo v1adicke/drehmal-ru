@@ -1,6 +1,7 @@
 """Downloads (resume, hash mismatch, fallback address), local archives, safe extraction."""
 import hashlib
 import http.server
+import io
 import os
 import threading
 import zipfile
@@ -66,6 +67,14 @@ def test_hash_mismatch_is_refused_and_removed(server, tmp_path):
     with pytest.raises(IN.InputError):
         IN.download(f"{server}/other", str(dest), len(DATA), SHA, log=lambda *_: None, backoff=0)
     assert not dest.exists() and not (tmp_path / "g.zip.part").exists()
+
+
+def test_download_reports_progress_as_the_player_draws_it(server, tmp_path):
+    from drl import player as P
+    out = io.StringIO()
+    bar = P.UI(True, out=out).progress("f", len(DATA))  # callback(done), as extract() calls it
+    IN.download(f"{server}/h", str(tmp_path / "f.bin"), len(DATA), SHA, log=lambda *_: None, progress=bar)
+    assert "f: 100%" in out.getvalue()
 
 
 def test_next_address_when_one_is_gone(server, tmp_path):

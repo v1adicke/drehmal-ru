@@ -208,6 +208,7 @@ def matches(path, size, digest, algo="sha256"):
 
 def download(urls, dest, size, digest, algo="sha256", log=print, progress=None, tries=4, timeout=60, backoff=2):
     """Fetch the first URL that works into `dest`, resuming `dest`.part, then check size and hash.
+    `progress`: a callback(bytes so far), as for extract().
 
     Returns `dest`. A file already in place with the right hash is kept. Raises InputError. One
     process at a time fetches a given file (runs on other game folders share the cache).
@@ -277,7 +278,7 @@ def _download(urls, dest, size, digest, algo, log, progress, tries, timeout, bac
                                 f.write(b)
                                 got += len(b)
                                 if progress:
-                                    progress(got, size)
+                                    progress(got)
                 except urllib.error.HTTPError as ex:
                     last = ex
                     if ex.code == 416 and have == size:
