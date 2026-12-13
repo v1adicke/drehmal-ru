@@ -1,0 +1,725 @@
+{
+ "terms": [
+  {
+   "en": "Mystic Elder",
+   "ru": "Старейшина-мистик",
+   "type": "term",
+   "what": "титул (Кайв и другие); мн. «старейшины-мистики»",
+   "status": "decided"
+  },
+  {
+   "en": "Elder Will",
+   "ru": "Воля Старейшины",
+   "type": "term",
+   "what": "чего желает Кайв",
+   "status": "decided"
+  },
+  {
+   "en": "remnant",
+   "ru": "осколок",
+   "type": "hint",
+   "what": "как Кайв называет игрока: осколок Авсома",
+   "status": "decided"
+  },
+  {
+   "en": "the Veil",
+   "ru": "Завеса",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Veilstone",
+   "ru": "камень Завесы",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Divine Moon",
+   "ru": "Божественная луна",
+   "type": "term",
+   "what": "Ло’Даар",
+   "status": "decided"
+  },
+  {
+   "en": "Burnt Lord",
+   "ru": "Сожжённый Владыка",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "yavNet",
+   "ru": "явСеть",
+   "type": "term",
+   "what": "сеть комплекса Явликс",
+   "status": "decided"
+  },
+  {
+   "en": "ArkAngel",
+   "ru": "Аркангел",
+   "type": "term",
+   "what": "проект Авсома; в голосе авСИС — АРКАНГЕЛ",
+   "status": "decided"
+  },
+  {
+   "en": "Conservator",
+   "ru": "Хранитель",
+   "type": "hint",
+   "what": "титул",
+   "status": "decided"
+  },
+  {
+   "en": "Day of Patronage",
+   "ru": "День Покровительства",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Aspirant",
+   "ru": "претендент",
+   "type": "hint",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Facet",
+   "ru": "Грань",
+   "type": "hint",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Greatbeast",
+   "ru": "Великий Зверь",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Seeker",
+   "ru": "Искатель",
+   "type": "hint",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Malevolentia",
+   "ru": "Малеволенция",
+   "type": "term",
+   "what": "меч",
+   "status": "decided"
+  },
+  {
+   "en": "Prismatic Council",
+   "ru": "Радужный совет",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Sprout of Anguish",
+   "ru": "Росток страдания",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "his Radiance",
+   "ru": "Его Сиятельство",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Wise Wyrm",
+   "ru": "Мудрый Змий",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Brightwyrm",
+   "ru": "Сияющий Змий",
+   "type": "term",
+   "what": "Лай",
+   "status": "decided"
+  },
+  {
+   "en": "Star-Rise Drake",
+   "ru": "Драконица Звёздного Восхода",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Mt. Ebonfire",
+   "ru": "гора Чернопламя",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Riverstead",
+   "ru": "Приречье",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Whitewall",
+   "ru": "Белостенье",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Bright Capital",
+   "ru": "Светлая Столица",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Tempest",
+   "ru": "Буря",
+   "type": "hint",
+   "what": "титул Палейсиды",
+   "status": "decided"
+  },
+  {
+   "en": "Loraga Keep",
+   "ru": "крепость Лорага",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "potentia",
+   "ru": "потенциал",
+   "type": "hint",
+   "what": "энергетическое свойство рентита и катализаторов",
+   "status": "decided"
+  },
+  {
+   "en": "Burnt God",
+   "ru": "Сожжённый Бог",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Nightwalker",
+   "ru": "Ночной ходок",
+   "type": "term",
+   "what": "мн. «Ночные Ходоки»",
+   "status": "decided"
+  },
+  {
+   "en": "Primal Caverns",
+   "ru": "Первородные пещеры",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Numencore",
+   "ru": "Нумен-ядро",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Shatterhorn",
+   "ru": "Ломорог",
+   "type": "term",
+   "what": "Shatterhorn Gulch — ущелье Ломорога",
+   "status": "decided"
+  },
+  {
+   "en": "Voidtear",
+   "ru": "Пусторез",
+   "type": "term",
+   "what": "Voidtear Dagger — кинжал-пусторез",
+   "status": "decided"
+  },
+  {
+   "en": "Av2",
+   "ru": "Ав2",
+   "type": "hint",
+   "what": "летосчисление: «в Ав2 1702 году»",
+   "status": "decided"
+  },
+  {
+   "en": "Stasis Facility",
+   "ru": "Комплекс стазиса",
+   "type": "term",
+   "what": "где игрок просыпается",
+   "status": "decided"
+  },
+  {
+   "en": "Ever-Fear",
+   "ru": "Вечный Страх",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Foundry",
+   "ru": "Литейная",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Resonant Halls",
+   "ru": "Гулкие чертоги",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Executive Unit",
+   "ru": "Исполнительный юнит",
+   "type": "term",
+   "what": "босс/моб",
+   "status": "decided"
+  },
+  {
+   "en": "Eyebiter",
+   "ru": "Глазогрыз",
+   "type": "term",
+   "what": "оружие",
+   "status": "decided"
+  },
+  {
+   "en": "Flammer",
+   "ru": "Огнемолот",
+   "type": "term",
+   "what": "оружие",
+   "status": "decided"
+  },
+  {
+   "en": "Magestep",
+   "ru": "Поступь мага",
+   "type": "term",
+   "what": "ботинки",
+   "status": "decided"
+  },
+  {
+   "en": "Festering Strides",
+   "ru": "Гниющая поступь",
+   "type": "term",
+   "what": "ботинки",
+   "status": "decided"
+  },
+  {
+   "en": "Voidtear Dagger",
+   "ru": "Кинжал-пусторез",
+   "type": "term",
+   "what": "оружие",
+   "status": "decided"
+  },
+  {
+   "en": "Yriel",
+   "ru": "Ириэль",
+   "type": "term",
+   "what": "пророк",
+   "status": "decided"
+  },
+  {
+   "en": "Dahroehl",
+   "ru": "Даароэл",
+   "type": "term",
+   "what": "Аспект",
+   "status": "decided"
+  },
+  {
+   "en": "Muhs",
+   "ru": "Мус",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Baltisar",
+   "ru": "Бальтисар",
+   "type": "term",
+   "what": "аббат",
+   "status": "decided"
+  },
+  {
+   "en": "Desolation",
+   "ru": "Опустошение",
+   "type": "term",
+   "what": "место",
+   "status": "decided"
+  },
+  {
+   "en": "Hiraeth",
+   "ru": "Хираэт",
+   "type": "term",
+   "what": "трек",
+   "status": "decided"
+  },
+  {
+   "en": "Resonant Eye",
+   "ru": "Гулкое Око",
+   "type": "term",
+   "what": "место, пара к Гулким чертогам",
+   "status": "decided"
+  },
+  {
+   "en": "Ebony Veldt",
+   "ru": "Эбеновый вельд",
+   "type": "term",
+   "what": "регион",
+   "status": "decided"
+  },
+  {
+   "en": "Grand Pike Canyon",
+   "ru": "Каньон Великого Пика",
+   "type": "term",
+   "what": "регион",
+   "status": "decided"
+  },
+  {
+   "en": "Spearhead Forest",
+   "ru": "Копейный лес",
+   "type": "term",
+   "what": "регион",
+   "status": "decided"
+  },
+  {
+   "en": "Island of Dawn",
+   "ru": "Остров Зари",
+   "type": "term",
+   "what": "регион",
+   "status": "decided"
+  },
+  {
+   "en": "Island of Dusk",
+   "ru": "Остров Сумерек",
+   "type": "term",
+   "what": "регион",
+   "status": "decided"
+  },
+  {
+   "en": "Palisades Heath",
+   "ru": "Палисадная пустошь",
+   "type": "term",
+   "what": "регион",
+   "status": "decided"
+  },
+  {
+   "en": "Abyssal Elder",
+   "ru": "Старший Бездны",
+   "type": "term",
+   "what": "титул Даара",
+   "status": "decided"
+  },
+  {
+   "en": "Glacial Elder",
+   "ru": "Старшая Льдов",
+   "type": "term",
+   "what": "титул Лоэ, женский род",
+   "status": "decided"
+  },
+  {
+   "en": "Lahrs",
+   "ru": "Ларс",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Larhs",
+   "ru": "Ларс",
+   "type": "term",
+   "what": "опечатка Lahrs",
+   "status": "decided"
+  },
+  {
+   "en": "Mythbreaker",
+   "ru": "Мифолом",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "The Mythbreaker",
+   "ru": "Истинный Мифолом",
+   "type": "term",
+   "what": "истинная версия, mythbreaker_true",
+   "status": "decided"
+  },
+  {
+   "en": "Orrian",
+   "ru": "Ориан",
+   "type": "term",
+   "what": "всадница драконов",
+   "status": "decided"
+  },
+  {
+   "en": "Chief Science Officer",
+   "ru": "главный учёный",
+   "type": "term",
+   "what": "должность в Авсоме",
+   "status": "decided"
+  },
+  {
+   "en": "Chief Observer",
+   "ru": "главный наблюдатель",
+   "type": "term",
+   "what": "должность",
+   "status": "decided"
+  },
+  {
+   "en": "Primary Collection Facility",
+   "ru": "Главный комплекс сбора энергии",
+   "type": "term",
+   "what": "объект Авсома",
+   "status": "decided"
+  },
+  {
+   "en": "Spiral Anomaly",
+   "ru": "Спиральная аномалия",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Harbinger",
+   "ru": "Предвестник",
+   "type": "term",
+   "what": "обращение к Тетлейну",
+   "status": "decided"
+  },
+  {
+   "en": "Great Aspects",
+   "ru": "Старшие Аспекты",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Major Aspects",
+   "ru": "Высшие Аспекты",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Minor Aspects",
+   "ru": "Малые Аспекты",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Land-Fall Drake",
+   "ru": "Дракон Землепада",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Omamari",
+   "ru": "Омамари",
+   "type": "term",
+   "what": "месяц; в датах родительный падеж",
+   "status": "decided"
+  },
+  {
+   "en": "Virmakla",
+   "ru": "Вирмакла",
+   "type": "term",
+   "what": "месяц; в датах родительный падеж",
+   "status": "decided"
+  },
+  {
+   "en": "Toransoma",
+   "ru": "Торансома",
+   "type": "term",
+   "what": "месяц; в датах родительный падеж",
+   "status": "decided"
+  },
+  {
+   "en": "Tasgantuo",
+   "ru": "Тасгантуо",
+   "type": "term",
+   "what": "месяц; в датах родительный падеж",
+   "status": "decided"
+  },
+  {
+   "en": "Tasganroma",
+   "ru": "Тасганрома",
+   "type": "term",
+   "what": "месяц; в датах родительный падеж",
+   "status": "decided"
+  },
+  {
+   "en": "Primary Energy Collection Facility",
+   "ru": "Главный комплекс сбора энергии",
+   "type": "term",
+   "what": "объект Авсома",
+   "status": "decided"
+  },
+  {
+   "en": "Divinity Engine",
+   "ru": "Двигатель Божественности",
+   "type": "term",
+   "what": "отдельно от God Machine = «Божественная машина»",
+   "status": "decided"
+  },
+  {
+   "en": "Blast Door",
+   "ru": "гермодверь",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Code of Cinder",
+   "ru": "Пепельный кодекс",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Drehmaklah",
+   "ru": "Дрэмакла",
+   "what": "месяц; в дате «15 Дрэмаклы»",
+   "type": "term",
+   "status": "decided"
+  },
+  {
+   "en": "Maelmaklah",
+   "ru": "Мейлмакла",
+   "what": "месяц; в дате «16 Мейлмаклы»",
+   "type": "term",
+   "status": "decided"
+  },
+  {
+   "en": "Dreh'Noha",
+   "ru": "Дрэ’Ноха",
+   "what": "",
+   "type": "term",
+   "status": "decided"
+  },
+  {
+   "en": "Helmshire",
+   "ru": "Хелмшир",
+   "what": "посёлок",
+   "type": "term",
+   "status": "decided"
+  },
+  {
+   "en": "Gulf of Drehmal",
+   "ru": "залив Дрэмала",
+   "what": "не «Дрэмальский залив»",
+   "type": "term",
+   "status": "decided"
+  },
+  {
+   "en": "Dahrohma",
+   "ru": "Даарома",
+   "what": "месяц; сокращение «даар.»",
+   "type": "term",
+   "status": "decided"
+  },
+  {
+   "en": "Lordlady",
+   "ru": "Владыка-Владычица",
+   "what": "божество; чередование Он/Она как в источнике",
+   "type": "term",
+   "status": "decided"
+  },
+  {
+   "en": "Maelific Plague",
+   "ru": "Мейлова чума",
+   "what": "",
+   "type": "term",
+   "status": "decided"
+  },
+  {
+   "en": "Torahnlahu",
+   "ru": "Торанлаху",
+   "type": "term",
+   "what": "месяц; не склоняется: «5 Торанлаху»",
+   "status": "decided"
+  },
+  {
+   "en": "Laimari",
+   "ru": "лаймари",
+   "type": "term",
+   "what": "народ Лай",
+   "status": "decided"
+  },
+  {
+   "en": "Viruhn",
+   "ru": "вируны",
+   "type": "term",
+   "what": "народ; созвучие с Виртуо",
+   "status": "decided"
+  },
+  {
+   "en": "Maelruhn",
+   "ru": "мейлруны",
+   "type": "term",
+   "what": "народ",
+   "status": "decided"
+  },
+  {
+   "en": "the Mother",
+   "ru": "Мать",
+   "type": "term",
+   "what": "чудовище Мейлиса",
+   "status": "decided"
+  },
+  {
+   "en": "Defiler",
+   "ru": "Осквернитель",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Those Beyond",
+   "ru": "Запредельные",
+   "type": "term",
+   "what": "пророчества",
+   "status": "decided"
+  },
+  {
+   "en": "Blasphemous Eye",
+   "ru": "Богохульное Око",
+   "type": "term",
+   "what": "",
+   "status": "decided"
+  },
+  {
+   "en": "Ya'Kruul",
+   "ru": "Я’Круул",
+   "type": "term",
+   "what": "источник пишет и Ya’kruul",
+   "status": "decided"
+  },
+  {
+   "en": "Loelein",
+   "ru": "Лоэлейн",
+   "type": "term",
+   "what": "Старшая Льдов Лоэ; Loelehyn тоже «Лоэлейн»",
+   "status": "decided"
+  },
+  {
+   "en": "Star-Kin",
+   "ru": "звёздородец",
+   "type": "term",
+   "what": "с ё",
+   "status": "decided"
+  }
+ ]
+}

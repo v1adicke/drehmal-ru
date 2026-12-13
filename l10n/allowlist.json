@@ -1,0 +1,69 @@
+{
+  "_doc": "English that stays English. 'sweep' entries silence the independent sweep (regex on the run, optional regex on where it was found); 'units' entries keep an extracted unit untranslated (regex on its visible text, optional role). Each entry says why.",
+  "sweep": [
+    {
+      "where": "^dp:[^/]+/data/[^/]+/tags/",
+      "reason": "comments inside tag JSON; tags hold no text"
+    },
+    {
+      "where": "^dp:hi_drehmal/data/dialogue/extra/",
+      "reason": "dev notes in a folder the game does not load"
+    },
+    {
+      "where": "^file:data/command_storage_nd_tools\\.dat",
+      "reason": "developer waypoint tool storage, not reachable in normal play"
+    },
+    {
+      "where": "^file:data/command_storage_customizable_armor_stands\\.dat",
+      "reason": "third-party armor stand tool storage"
+    },
+    {
+      "run": "^(space run tp Keeko|scoreboard players set playerCount playerCount)$",
+      "reason": "command text stored as data"
+    },
+    {
+      "run": "^Random spawn bonus$",
+      "reason": "vanilla attribute modifier id"
+    },
+    {
+      "run": "only (discoveries|primordial)",
+      "reason": "advancement command syntax"
+    },
+    {
+      "run": "towers matches$|^if score .* matches$",
+      "reason": "scoreboard command syntax"
+    },
+    {
+      "run": "^(air replace light|barrier replace air)$",
+      "reason": "fill command syntax"
+    },
+    {
+      "where": "/attack_choose\\.mcfunction",
+      "reason": "attribute modifier ids (internal)"
+    },
+    {
+      "where": "/predicates/.*\\.json",
+      "reason": "__comment__ fields in predicates"
+    },
+    {
+      "where": "/item_modifiers/name_game/",
+      "reason": "obfuscated joke lore of the name game: rendered as random glyphs"
+    },
+    {
+      "run": "^CeE CeE$",
+      "reason": "binary block data that happens to read as letters"
+    }
+  ],
+  "units": [
+    {
+      "text": "^[a-z0-9_]+$",
+      "role": "name",
+      "reason": "holotext and tracker ids used by texture rules and selectors"
+    },
+    {
+      "text": "^(Unt|peno|Overworld Ambience\\.|one with everything|pure\\. |hi everyone111!!!11)$",
+      "role": "name",
+      "reason": "playlist names the map's testers typed, left in the world's avPod storage under their player ids; the player never sees them"
+    }
+  ]
+}

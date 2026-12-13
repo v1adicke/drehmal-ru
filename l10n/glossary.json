@@ -1,0 +1,769 @@
+{
+ "translit": {
+  "principle": "Выдуманные имена (язык рихсельч и т.п.) передаются по произношению, которое даёт вики сообщества, а где его нет — по написанию по правилам ниже. Осмысленные английские названия переводятся.",
+  "rules": [
+   [
+    "h после гласной (ah, eh, ih, oh, uh) не читается",
+    "Avsohm → Авсом, Loruhn → Лорун, Tahsgan → Тасган"
+   ],
+   [
+    "h между гласными и в начале слова → х",
+    "Naharja → Нахарья, Noha → Ноха, Homli → Хомли"
+   ],
+   [
+    "ae → ей (э в начале слова)",
+    "Mael → Мейл, Tethlaen → Тетлейн, Palaesida → Палейсида"
+   ],
+   [
+    "ai → ай; ay, ei → ей (ай, если вики так читает)",
+    "Casai → Касай, Vayniklah → Вейникла, Firteid → Фиртайд"
+   ],
+   [
+    "eh → э после согласной в начале слога, иначе е",
+    "Drehmal → Дрэмал, Tehrmari → тэрмари"
+   ],
+   [
+    "kh → к; th → т; rh → р; ph → ф",
+    "Khive → Кайв, Tharhan → Тархан, Rhaveloth → Равелот"
+   ],
+   [
+    "j → й (перед гласной: я, ю, е)",
+    "Naharja → Нахарья, Merijool → Мериюл, Ytaj → Итай"
+   ],
+   [
+    "x → кс; в начале слова → з",
+    "Tharxax → Тарксакс, Xorkevah → Зоркева"
+   ],
+   [
+    "y: в начале перед гласной → й/я/ю, иначе и",
+    "Yavhlix → Явликс, Drabyel → Драбьел"
+   ],
+   [
+    "c → к, перед e/i/y → с",
+    "Casai → Касай, Adacia → Адасия"
+   ],
+   [
+    "немое конечное e не пишется",
+    "Khive → Кайв"
+   ],
+   [
+    "апострофы сохраняются (’)",
+    "Lo'Dahr → Ло’Даар"
+   ],
+   [
+    "совпадение с русским словом обходим удвоением гласной",
+    "Dahr → Даар, Sahd → Саад"
+   ],
+   [
+    "народы — со строчной буквы, несклоняемые; прилагательные на -ский",
+    "дрэмари, авсомский"
+   ]
+  ]
+ },
+ "terms": [
+  {
+   "en": "Drehmal",
+   "ru": "Дрэмал",
+   "type": "translit",
+   "what": "бог-Змей и континент",
+   "status": "approved",
+   "note": "произношение не найдено; «Дремал» читается как глагол «дремал»",
+   "units": 130
+  },
+  {
+   "en": "Drehmari",
+   "ru": "дрэмари",
+   "type": "translit",
+   "what": "народ",
+   "status": "approved",
+   "note": "прил. «дрэмарийский»",
+   "units": 98
+  },
+  {
+   "en": "Maelihs",
+   "ru": "Мейлис",
+   "type": "translit",
+   "what": "бог хаоса",
+   "status": "approved",
+   "note": "вики: «mail-iss»",
+   "units": 217
+  },
+  {
+   "en": "Mael",
+   "ru": "Мейл",
+   "type": "translit",
+   "what": "краткое имя Мейлиса; «хаос» на рихсельче",
+   "status": "approved",
+   "note": "вики: рифмуется с «mail»",
+   "units": 36
+  },
+  {
+   "en": "Maelmari",
+   "ru": "мейлмари",
+   "type": "translit",
+   "what": "народ Мейлиса",
+   "status": "approved",
+   "units": 64
+  },
+  {
+   "en": "Avsohm",
+   "ru": "Авсом",
+   "type": "translit",
+   "what": "империя",
+   "status": "approved",
+   "note": "вики: «av-sAWm»",
+   "units": 134
+  },
+  {
+   "en": "Avsohmic",
+   "ru": "авсомский",
+   "type": "translit",
+   "what": "прилагательное",
+   "status": "approved",
+   "units": 110
+  },
+  {
+   "en": "Avsohmic Empire",
+   "ru": "Авсомская империя",
+   "type": "translate",
+   "what": "государство",
+   "status": "approved",
+   "units": 23
+  },
+  {
+   "en": "Virtuo",
+   "ru": "Виртуо",
+   "type": "translit",
+   "what": "богиня",
+   "status": "approved",
+   "note": "вики: «vurr-chew-oh»; по написанию звучит естественнее",
+   "units": 96
+  },
+  {
+   "en": "Virmari",
+   "ru": "вирмари",
+   "type": "translit",
+   "what": "народ Виртуо",
+   "status": "approved",
+   "units": 29
+  },
+  {
+   "en": "Tethlaen",
+   "ru": "Тетлейн",
+   "type": "translit",
+   "what": "Аспект Страха",
+   "status": "approved",
+   "note": "вики: «teth-lain»",
+   "units": 47
+  },
+  {
+   "en": "Khive",
+   "ru": "Кайв",
+   "type": "translit",
+   "what": "Старший Аспект Магии",
+   "status": "approved",
+   "note": "вики: твёрдое K, рифма с «dive»",
+   "units": 80
+  },
+  {
+   "en": "Khivian",
+   "ru": "кайвский",
+   "type": "translit",
+   "what": "прилагательное",
+   "status": "approved",
+   "units": 2
+  },
+  {
+   "en": "Tehrmari",
+   "ru": "тэрмари",
+   "type": "translit",
+   "what": "народ, рождённые Аспектами",
+   "status": "approved",
+   "units": 52
+  },
+  {
+   "en": "Rihelma",
+   "ru": "Рихельма",
+   "type": "translit",
+   "what": "Старший Аспект Неба",
+   "status": "approved",
+   "units": 38
+  },
+  {
+   "en": "Dahr",
+   "ru": "Даар",
+   "type": "translit",
+   "what": "Старший Аспект Моря; «море» на рихсельче",
+   "status": "approved",
+   "note": "«Дар» совпало бы с русским словом",
+   "units": 74
+  },
+  {
+   "en": "Lo'Dahr",
+   "ru": "Ло’Даар",
+   "type": "translit",
+   "what": "божественная луна, дом Аспектов",
+   "status": "approved",
+   "units": 32
+  },
+  {
+   "en": "Sahd",
+   "ru": "Саад",
+   "type": "translit",
+   "what": "остров",
+   "status": "approved",
+   "note": "«Сад» совпало бы с русским словом",
+   "units": 26
+  },
+  {
+   "en": "Lai",
+   "ru": "Лай",
+   "type": "translit",
+   "what": "Аспект Тепла",
+   "status": "approved",
+   "note": "вики: «lie»",
+   "units": 36
+  },
+  {
+   "en": "Loe",
+   "ru": "Лоэ",
+   "type": "translit",
+   "what": "Аспект Холода",
+   "status": "approved",
+   "units": 29
+  },
+  {
+   "en": "Voynahla",
+   "ru": "Войнала",
+   "type": "translit",
+   "what": "Аспект Смерти",
+   "status": "approved",
+   "note": "вики: «voy-NAW-la»",
+   "units": 28
+  },
+  {
+   "en": "Vayniklah",
+   "ru": "Вейникла",
+   "type": "translit",
+   "what": "Аспект Жизни",
+   "status": "approved",
+   "note": "вики: «vay-NEEK-law»",
+   "units": 24
+  },
+  {
+   "en": "Taihgel",
+   "ru": "Тайгел",
+   "type": "translit",
+   "what": "Старший Аспект Земли",
+   "status": "approved",
+   "note": "вики: «tie-gell»",
+   "units": 19
+  },
+  {
+   "en": "Noha",
+   "ru": "Ноха",
+   "type": "translit",
+   "what": "Аспект Урожая",
+   "status": "approved",
+   "note": "вики: «no-haw»",
+   "units": 19
+  },
+  {
+   "en": "Palaesida",
+   "ru": "Палейсида",
+   "type": "translit",
+   "what": "Аспект Бурь",
+   "status": "approved",
+   "note": "вики: «pal-ay-see-duh»",
+   "units": 17
+  },
+  {
+   "en": "Aspect",
+   "ru": "Аспект",
+   "type": "translate",
+   "what": "бог-Аспект",
+   "status": "approved",
+   "note": "Aspect of Death → Аспект Смерти",
+   "units": 53
+  },
+  {
+   "en": "Elder Aspect",
+   "ru": "Старший Аспект",
+   "type": "translate",
+   "what": "титул",
+   "status": "approved",
+   "units": 1
+  },
+  {
+   "en": "Torahn",
+   "ru": "Торан",
+   "type": "translit",
+   "what": "солнце",
+   "status": "approved",
+   "units": 23
+  },
+  {
+   "en": "Loruhn",
+   "ru": "Лорун",
+   "type": "translit",
+   "what": "луна",
+   "status": "approved",
+   "note": "вики: «low-roon»",
+   "units": 11
+  },
+  {
+   "en": "Lorahn",
+   "ru": "Лоран",
+   "type": "translit",
+   "what": "луна (в составных именах)",
+   "status": "approved",
+   "note": "вики: «lor-on»",
+   "units": 29
+  },
+  {
+   "en": "Insohm",
+   "ru": "Инсом",
+   "type": "translit",
+   "what": "орден",
+   "status": "approved",
+   "note": "вики: «in-sAWm»",
+   "units": 42
+  },
+  {
+   "en": "Order of Insohm",
+   "ru": "Орден Инсома",
+   "type": "translate",
+   "what": "орден",
+   "status": "approved",
+   "units": 18
+  },
+  {
+   "en": "Casai",
+   "ru": "Касай",
+   "type": "translit",
+   "what": "регион",
+   "status": "approved",
+   "note": "вики: «cass-sigh»; прил. «касайский»",
+   "units": 32
+  },
+  {
+   "en": "Yavhlix",
+   "ru": "Явликс",
+   "type": "translit",
+   "what": "гора и регион",
+   "status": "approved",
+   "note": "Mt. Yavhlix → гора Явликс",
+   "units": 31
+  },
+  {
+   "en": "Ytaj",
+   "ru": "Итай",
+   "type": "translit",
+   "what": "дворец богов",
+   "status": "approved",
+   "note": "вики: «yih-tie»",
+   "units": 26
+  },
+  {
+   "en": "Merijool",
+   "ru": "Мериюл",
+   "type": "translit",
+   "what": "регион",
+   "status": "approved",
+   "note": "вики: «merry-yool»",
+   "units": 29
+  },
+  {
+   "en": "Dusps",
+   "ru": "Дусп",
+   "type": "translit",
+   "what": "город",
+   "status": "approved",
+   "note": "«Дуспс» трудно читать; прил. «дуспский»",
+   "units": 26
+  },
+  {
+   "en": "Naharja",
+   "ru": "Нахарья",
+   "type": "translit",
+   "what": "город тэрмари",
+   "status": "approved",
+   "note": "вики: «naw-har-yuh»",
+   "units": 26
+  },
+  {
+   "en": "Firteid",
+   "ru": "Фиртайд",
+   "type": "translit",
+   "what": "Город Приливов",
+   "status": "approved",
+   "note": "вики: «fur-tide»",
+   "units": 28
+  },
+  {
+   "en": "Tharhan",
+   "ru": "Тархан",
+   "type": "translit",
+   "what": "древний край и народ",
+   "status": "approved",
+   "units": 23
+  },
+  {
+   "en": "Tharxax",
+   "ru": "Тарксакс",
+   "type": "translit",
+   "what": "равнины и город",
+   "status": "approved",
+   "units": 37
+  },
+  {
+   "en": "Rhaveloth",
+   "ru": "Равелот",
+   "type": "translit",
+   "what": "город мейлмари",
+   "status": "approved",
+   "units": 24
+  },
+  {
+   "en": "Faehrcyle",
+   "ru": "Фэрсайл",
+   "type": "translit",
+   "what": "регион",
+   "status": "approved",
+   "note": "вики: «Fair-sigh-ull»; прил. «фэрсайлский»",
+   "units": 19
+  },
+  {
+   "en": "Drabyel",
+   "ru": "Драбьел",
+   "type": "translit",
+   "what": "город",
+   "status": "approved",
+   "units": 23
+  },
+  {
+   "en": "Anyr",
+   "ru": "Анир",
+   "type": "translit",
+   "what": "последний император",
+   "status": "approved",
+   "note": "вики: «un-eer»",
+   "units": 59
+  },
+  {
+   "en": "Emperor Anyr",
+   "ru": "император Анир",
+   "type": "translate",
+   "what": "титул",
+   "status": "approved",
+   "units": 21
+  },
+  {
+   "en": "Okeke",
+   "ru": "Океке",
+   "type": "translit",
+   "what": "город",
+   "status": "approved",
+   "units": 15
+  },
+  {
+   "en": "Avihm",
+   "ru": "Авим",
+   "type": "translit",
+   "what": "эпоха",
+   "status": "approved",
+   "note": "Third Avihm → Третий Авим",
+   "units": 27
+  },
+  {
+   "en": "Athrah",
+   "ru": "Атра",
+   "type": "translit",
+   "what": "город",
+   "status": "approved",
+   "units": 20
+  },
+  {
+   "en": "Mohta",
+   "ru": "Мота",
+   "type": "translit",
+   "what": "город",
+   "status": "approved",
+   "units": 17
+  },
+  {
+   "en": "Caer Adacia",
+   "ru": "Кэр-Адасия",
+   "type": "translit",
+   "what": "скрытый город",
+   "status": "approved",
+   "note": "вики: «Care uh-doss-ee-uh»",
+   "units": 17
+  },
+  {
+   "en": "Fort Nimahj",
+   "ru": "форт Нимай",
+   "type": "translit",
+   "what": "крепость",
+   "status": "approved",
+   "units": 16
+  },
+  {
+   "en": "Homli Tahsgan",
+   "ru": "Хомли Тасган",
+   "type": "translit",
+   "what": "герой",
+   "status": "approved",
+   "note": "вики: «home-lee taz-gan»",
+   "units": 11
+  },
+  {
+   "en": "Mihkmari",
+   "ru": "микмари",
+   "type": "translit",
+   "what": "иллагеры, ругательство",
+   "status": "approved",
+   "note": "«mihk» — грубое слово",
+   "units": 43
+  },
+  {
+   "en": "Drehua",
+   "ru": "дрэуа",
+   "type": "translit",
+   "what": "древний народ и язык",
+   "status": "approved",
+   "units": 14
+  },
+  {
+   "en": "Rihselch",
+   "ru": "рихсельч",
+   "type": "translit",
+   "what": "древний язык",
+   "status": "approved",
+   "note": "вики: «rice-elch»",
+   "units": 2
+  },
+  {
+   "en": "Aphelion",
+   "ru": "«Афелий»",
+   "type": "translate",
+   "what": "флагман Авсома",
+   "status": "approved",
+   "note": "астрономический термин, есть в русском",
+   "units": 22
+  },
+  {
+   "en": "Highfall",
+   "ru": "Высокопад",
+   "type": "translate",
+   "what": "город",
+   "status": "approved",
+   "note": "английское составное слово",
+   "units": 35
+  },
+  {
+   "en": "Mossfield",
+   "ru": "Мохополье",
+   "type": "translate",
+   "what": "город",
+   "status": "approved",
+   "units": 29
+  },
+  {
+   "en": "Ebonrun",
+   "ru": "Черноречье",
+   "type": "translate",
+   "what": "город",
+   "status": "approved",
+   "units": 16
+  },
+  {
+   "en": "Heartwood",
+   "ru": "Сердцевина",
+   "type": "translate",
+   "what": "лесной регион",
+   "status": "approved",
+   "units": 24
+  },
+  {
+   "en": "Frostfang",
+   "ru": "Ледяной Клык",
+   "type": "translate",
+   "what": "легендарный предмет; событие",
+   "status": "approved",
+   "units": 25
+  },
+  {
+   "en": "Kiln of Virtuo",
+   "ru": "Горнило Виртуо",
+   "type": "translate",
+   "what": "место",
+   "status": "approved",
+   "units": 12
+  },
+  {
+   "en": "Hellcrags",
+   "ru": "Адские Утёсы",
+   "type": "translate",
+   "what": "регион",
+   "status": "approved",
+   "units": 8
+  },
+  {
+   "en": "Black Jungle",
+   "ru": "Чёрные Джунгли",
+   "type": "translate",
+   "what": "регион",
+   "status": "approved",
+   "units": 20
+  },
+  {
+   "en": "Burnt Palace",
+   "ru": "Сожжённый дворец",
+   "type": "translate",
+   "what": "место",
+   "status": "approved",
+   "units": 19
+  },
+  {
+   "en": "Primal Tree",
+   "ru": "Первородное Древо",
+   "type": "translate",
+   "what": "место",
+   "status": "approved",
+   "units": 20
+  },
+  {
+   "en": "Blue Exodus",
+   "ru": "Синий Исход",
+   "type": "translate",
+   "what": "фракция",
+   "status": "approved",
+   "units": 29
+  },
+  {
+   "en": "Red Dawn",
+   "ru": "Алая Заря",
+   "type": "translate",
+   "what": "фракция",
+   "status": "approved",
+   "units": 26
+  },
+  {
+   "en": "Chosen Kingdom",
+   "ru": "Избранное королевство",
+   "type": "translate",
+   "what": "государство",
+   "status": "approved",
+   "units": 10
+  },
+  {
+   "en": "Tidal Republic",
+   "ru": "Приливная республика",
+   "type": "translate",
+   "what": "государство",
+   "status": "approved",
+   "units": 2
+  },
+  {
+   "en": "Tri-Moon Theocracy",
+   "ru": "Теократия Трёх Лун",
+   "type": "translate",
+   "what": "государство",
+   "status": "approved",
+   "units": 9
+  },
+  {
+   "en": "Mythoclast",
+   "ru": "Мифокласт",
+   "type": "translit",
+   "what": "класс легендарного оружия",
+   "status": "approved",
+   "note": "как «иконокласт»",
+   "units": 65
+  },
+  {
+   "en": "Mythbreaker",
+   "ru": "Мифолом",
+   "type": "translate",
+   "what": "легендарный клинок",
+   "status": "approved",
+   "units": 21
+  },
+  {
+   "en": "Runic Catalyst",
+   "ru": "Рунный катализатор",
+   "type": "translate",
+   "what": "предмет-валюта",
+   "status": "approved",
+   "units": 4
+  },
+  {
+   "en": "Divine Bauble",
+   "ru": "Божественная безделушка",
+   "type": "translate",
+   "what": "предмет",
+   "status": "approved",
+   "units": 1
+  },
+  {
+   "en": "Primal Energy",
+   "ru": "первородная энергия",
+   "type": "translate",
+   "what": "сила",
+   "status": "approved",
+   "units": 13
+  },
+  {
+   "en": "Rehntite",
+   "ru": "рентит",
+   "type": "translit",
+   "what": "металл",
+   "status": "approved",
+   "units": 11
+  },
+  {
+   "en": "Playlist",
+   "ru": "Плейлист",
+   "type": "translate",
+   "what": "музыкальный проигрыватель",
+   "status": "approved",
+   "units": 47
+  },
+  {
+   "en": "avSYS",
+   "ru": "авСИС",
+   "type": "translit",
+   "what": "ИИ Авсома",
+   "status": "approved",
+   "note": "голос; см. вопрос в отчёте",
+   "units": 12
+  },
+  {
+   "en": "Keeko100",
+   "ru": "Keeko100",
+   "type": "keep",
+   "what": "создатель карты",
+   "status": "approved",
+   "note": "ник",
+   "units": 8
+  },
+  {
+   "en": "123itsaMe",
+   "ru": "123itsaMe",
+   "type": "keep",
+   "what": "ник",
+   "status": "approved",
+   "units": 1
+  },
+  {
+   "en": "Zerdguyyy",
+   "ru": "Zerdguyyy",
+   "type": "keep",
+   "what": "ник",
+   "status": "approved",
+   "units": 4
+  }
+ ],
+ "approved": "2026-12-12"
+}

@@ -1,0 +1,286 @@
+{"id": "c:0012a1a67921c4", "kind": "c", "ru": "Работа мастера", "origin": "auto"}
+{"id": "c:0064fee7d6ee09", "kind": "c", "ru": "Урон при атаке: 10", "origin": "auto"}
+{"id": "c:00a83e2329ba7a", "kind": "c", "ru": "Скорость атаки: 1.8", "origin": "auto"}
+{"id": "c:01a4f6129688d0", "kind": "c", "ru": "Скорость атаки: 3.5", "origin": "auto"}
+{"id": "c:0259b2a3674491", "kind": "c", "ru": "+1 Твёрдость брони", "origin": "auto"}
+{"id": "c:02c5355fb0f3f4", "kind": "c", "ru": "+14 Максимальное здоровье", "origin": "auto"}
+{"id": "c:0358ac9b4fdc7e", "kind": "c", "ru": "-15% Скорость атаки", "origin": "auto"}
+{"id": "c:03747f951a1acf", "kind": "c", "ru": "+50% Максимальное здоровье", "origin": "auto"}
+{"id": "c:040ac13867b72e", "kind": "c", "ru": "+0.028 Скорость передвижения", "origin": "auto"}
+{"id": "c:042a75162ec05e", "kind": "c", "ru": "Скорость атаки: 4", "origin": "auto"}
+{"id": "c:05d62180b87702", "kind": "c", "ru": "Урон при атаке: 16", "origin": "auto"}
+{"id": "c:06ab9e2e8b9ba0", "kind": "c", "ru": "Урон умений: 18", "origin": "auto"}
+{"id": "c:08bd5bde45d7f9", "kind": "c", "ru": "Скорость атаки: 1.2", "origin": "auto"}
+{"id": "c:092c02ba943310", "kind": "c", "ru": "+10 Максимальное здоровье", "origin": "auto"}
+{"id": "c:092c4df0f61164", "kind": "c", "ru": "+12 Максимальное здоровье", "origin": "auto"}
+{"id": "c:09ae562998852b", "kind": "c", "ru": "Урон при атаке: 6", "origin": "auto"}
+{"id": "c:09ffdda954fb55", "kind": "c", "ru": "Скорость атаки: 0.7", "origin": "auto"}
+{"id": "c:0bf43ddfb8bf45", "kind": "c", "ru": "+30% Скорость атаки", "origin": "auto"}
+{"id": "c:0d772338f59c5a", "kind": "c", "ru": "+6 Броня", "origin": "auto"}
+{"id": "c:0d8f3854947264", "kind": "c", "ru": "Скорость атаки: 0.6", "origin": "auto"}
+{"id": "c:0f8d960d506771", "kind": "c", "ru": "Легендарный", "origin": "auto"}
+{"id": "c:0fd911de5a6c34", "kind": "c", "ru": "Урон при атаке: 20", "origin": "auto"}
+{"id": "c:0ffea890834fce", "kind": "c", "ru": "-70% Скорость передвижения", "origin": "auto"}
+{"id": "c:109ac0046b8e43", "kind": "c", "ru": "Реликвия", "origin": "auto"}
+{"id": "c:10ce924026f8a7", "kind": "c", "ru": "+0.2 Скорость атаки", "origin": "auto"}
+{"id": "c:10f8df2875240f", "kind": "c", "ru": "+80% Сопротивление к отбрасыванию", "origin": "auto"}
+{"id": "c:1144d4faeed55d", "kind": "c", "ru": "Урон при атаке: 9.4", "origin": "auto"}
+{"id": "c:12a2894ab60a83", "kind": "c", "ru": "-10% Максимальное здоровье", "origin": "auto"}
+{"id": "c:131c42e330180e", "kind": "c", "ru": "+1 Броня", "origin": "auto"}
+{"id": "c:13aa3e20d2cea2", "kind": "c", "ru": "Урон в дальнем бою: 16", "origin": "auto"}
+{"id": "c:13f86b54734671", "kind": "c", "ru": "-40% Урон при атаке", "origin": "auto"}
+{"id": "c:1589b058e84444", "kind": "c", "ru": "-0.06 Скорость передвижения", "origin": "auto"}
+{"id": "c:15bae8e9aed9db", "kind": "c", "ru": "Скорость атаки: 2.3", "origin": "auto"}
+{"id": "c:1627e7b29a2351", "kind": "c", "ru": "-3 Скорость атаки", "origin": "auto"}
+{"id": "c:166ae0195b01cf", "kind": "c", "ru": "+6% Максимальное здоровье", "origin": "auto"}
+{"id": "c:16cd27bac58b4a", "kind": "c", "ru": "+2 Урон при атаке", "origin": "auto"}
+{"id": "c:1708c133445030", "kind": "c", "ru": "Сопротивление к отбрасыванию: 60%", "origin": "auto"}
+{"id": "c:18114cc7954338", "kind": "c", "ru": "+50% Урон при атаке", "origin": "auto"}
+{"id": "c:1817eed8874445", "kind": "c", "ru": "Скорость атаки: 1.0", "origin": "auto"}
+{"id": "c:1d9656eb7b2ca2", "kind": "c", "ru": "Скорость атаки: 2.5", "origin": "auto"}
+{"id": "c:1efccc02f938bf", "kind": "c", "ru": "-90% Урон при атаке", "origin": "auto"}
+{"id": "c:1f7c83634cec1b", "kind": "c", "ru": "Скорость атаки: 0.1", "origin": "auto"}
+{"id": "c:225998f28183b7", "kind": "c", "ru": "-70% Максимальное здоровье", "origin": "auto"}
+{"id": "c:23d9d264dc61f7", "kind": "c", "ru": "-0.02 Скорость передвижения", "origin": "auto"}
+{"id": "c:2430317df6e277", "kind": "c", "ru": "+50% Скорость передвижения", "origin": "auto"}
+{"id": "c:245ac317735e7a", "kind": "c", "ru": "-80% Броня", "origin": "auto"}
+{"id": "c:25742e81b5459c", "kind": "c", "ru": "-30% Скорость атаки", "origin": "auto"}
+{"id": "c:268829f8f15a7a", "kind": "c", "ru": "Урон при атаке: 7.6", "origin": "auto"}
+{"id": "c:2a6a2e96922f13", "kind": "c", "ru": "+4 Твёрдость брони", "origin": "auto"}
+{"id": "c:2ac885d7bc4875", "kind": "c", "ru": "Урон при атаке: 17", "origin": "auto"}
+{"id": "c:2dbadf9b89b94f", "kind": "c", "ru": "Скорость атаки: 1.4", "origin": "auto"}
+{"id": "c:2fce5a79fe31c6", "kind": "c", "ru": "Сопротивление к отбрасыванию: 100%", "origin": "auto"}
+{"id": "c:3213ea03156bc6", "kind": "c", "ru": "+30% Скорость передвижения", "origin": "auto"}
+{"id": "c:32334417c6483b", "kind": "c", "ru": "Урон при атаке: 11.2", "origin": "auto"}
+{"id": "c:32487f2f57dac1", "kind": "c", "ru": "Скорость атаки: 0.3", "origin": "auto"}
+{"id": "c:32c6ec9274aa4f", "kind": "c", "ru": "+0.01 Скорость", "origin": "auto"}
+{"id": "c:33b1da49ed4a12", "kind": "c", "ru": "Урон умений: 250", "origin": "auto"}
+{"id": "c:340b45e0ab23ba", "kind": "c", "ru": "-30% Урон при атаке", "origin": "auto"}
+{"id": "c:341f33066eec42", "kind": "c", "ru": "+32% Скорость атаки", "origin": "auto"}
+{"id": "c:35ea12f7f93447", "kind": "c", "ru": "+40% Урон при атаке", "origin": "auto"}
+{"id": "c:36c42ae03557a0", "kind": "c", "ru": "Сопротивление к отбрасыванию: 40%", "origin": "auto"}
+{"id": "c:3776b96b47179b", "kind": "c", "ru": "-50% Урон при атаке", "origin": "auto"}
+{"id": "c:37ed98d9230183", "kind": "c", "ru": "-0.01 Скорость передвижения", "origin": "auto"}
+{"id": "c:38c0d38881a744", "kind": "c", "ru": "Артефакт", "origin": "auto"}
+{"id": "c:38f61bdcd38e9d", "kind": "c", "ru": "+4 Броня", "origin": "auto"}
+{"id": "c:38fd959e080218", "kind": "c", "ru": "-20% Максимальное здоровье", "origin": "auto"}
+{"id": "c:39c251ecf44cad", "kind": "c", "ru": "Когда надето на лошадь:", "origin": "auto"}
+{"id": "c:39dbb6a6e35956", "kind": "c", "ru": "+7 Твёрдость брони", "origin": "auto"}
+{"id": "c:3acac4fa2f9cd6", "kind": "c", "ru": "-20% Скорость передвижения", "origin": "auto"}
+{"id": "c:3c7ac6cd139a1d", "kind": "c", "ru": "+4% Скорость атаки", "origin": "auto"}
+{"id": "c:3dba72fa777e4f", "kind": "c", "ru": "Когда во второстепенной руке:", "origin": "auto"}
+{"id": "c:3f1cad4917894a", "kind": "c", "ru": "+30% Урон при атаке", "origin": "auto"}
+{"id": "c:40304d396d6c64", "kind": "c", "ru": "Скорость атаки: 0.8", "origin": "auto"}
+{"id": "c:40434bdfa3022a", "kind": "c", "ru": "-50% Скорость передвижения", "origin": "auto"}
+{"id": "c:404f2614c76f06", "kind": "c", "ru": "+0.025 Скорость передвижения", "origin": "auto"}
+{"id": "c:40f24401ac62da", "kind": "c", "ru": "+7 Броня", "origin": "auto"}
+{"id": "c:42cc6dd94fc7e2", "kind": "c", "ru": "+80% Максимальное здоровье", "origin": "auto"}
+{"id": "c:432fb6d5134c27", "kind": "c", "ru": "+20% Броня", "origin": "auto"}
+{"id": "c:43e0af519cde78", "kind": "c", "ru": "Скорость атаки: 3", "origin": "auto"}
+{"id": "c:44ee551c1f9e68", "kind": "c", "ru": "Урон при атаке: 30", "origin": "auto"}
+{"id": "c:45d6512b2d4d18", "kind": "c", "ru": "+0.1 Скорость", "origin": "auto"}
+{"id": "c:47fa76ee188803", "kind": "c", "ru": "+1 Сопротивление к отбрасыванию", "origin": "auto"}
+{"id": "c:487006269b4d1b", "kind": "c", "ru": "+20% Скорость передвижения", "origin": "auto"}
+{"id": "c:48f1096713a0e2", "kind": "c", "ru": "+4% Броня", "origin": "auto"}
+{"id": "c:49e87b883b7a5d", "kind": "c", "ru": "-0.015 Скорость передвижения", "origin": "auto"}
+{"id": "c:4a09b53a72a451", "kind": "c", "ru": "-40% Броня", "origin": "auto"}
+{"id": "c:4c938fa1cc3899", "kind": "c", "ru": "-17 Урон при атаке", "origin": "auto"}
+{"id": "c:4c9b286a6efbb5", "kind": "c", "ru": "+8% Урон при атаке", "origin": "auto"}
+{"id": "c:4ec3064993f223", "kind": "c", "ru": "-35 Скорость передвижения", "origin": "auto"}
+{"id": "c:50d9747040b03a", "kind": "c", "ru": "Скорость атаки: 0.35", "origin": "auto"}
+{"id": "c:5179df705f7d38", "kind": "c", "ru": "+20 Максимальное здоровье", "origin": "auto"}
+{"id": "c:52f7364f186ef4", "kind": "c", "ru": "-80% Твёрдость брони", "origin": "auto"}
+{"id": "c:53419e626c9709", "kind": "c", "ru": "Скорость атаки: 0.2", "origin": "auto"}
+{"id": "c:53f1d90a755954", "kind": "c", "ru": "Урон при атаке: 13", "origin": "auto"}
+{"id": "c:5548100ec0fca6", "kind": "c", "ru": "+40% Максимальное здоровье", "origin": "auto"}
+{"id": "c:55780d463d5070", "kind": "c", "ru": "-35 Максимальное здоровье", "origin": "auto"}
+{"id": "c:572879d3aac97d", "kind": "c", "ru": "Урон в дальнем бою: 21", "origin": "auto"}
+{"id": "c:58110bf2f9a22a", "kind": "c", "ru": "Скорость атаки: 1", "origin": "auto"}
+{"id": "c:58156823894587", "kind": "c", "ru": "+0.03 Скорость передвижения", "origin": "auto"}
+{"id": "c:5a6c9268fe9b42", "kind": "c", "ru": "+20% Скорость атаки", "origin": "auto"}
+{"id": "c:5bc37579f8764a", "kind": "c", "ru": "Скорость атаки: 0.5", "origin": "auto"}
+{"id": "c:5be63c7101e418", "kind": "c", "ru": "Урон при атаке: 11.6", "origin": "auto"}
+{"id": "c:5d65ca948b05b0", "kind": "c", "ru": "+24% Скорость атаки", "origin": "auto"}
+{"id": "c:5ea1ffe40e4dd6", "kind": "c", "ru": "+3 Броня", "origin": "auto"}
+{"id": "c:629eb68530d1c0", "kind": "c", "ru": "Урон при атаке: 10.4", "origin": "auto"}
+{"id": "c:62de679d75d86c", "kind": "c", "ru": "+45% Скорость атаки", "origin": "auto"}
+{"id": "c:63586ef78bf186", "kind": "c", "ru": "+6% Урон при атаке", "origin": "auto"}
+{"id": "c:64b43356f38ffb", "kind": "c", "ru": "-35 Броня", "origin": "auto"}
+{"id": "c:6586b51468dcfb", "kind": "c", "ru": "+0.015 Скорость передвижения", "origin": "auto"}
+{"id": "c:674615e3a64210", "kind": "c", "ru": "Когда обуто:", "origin": "auto"}
+{"id": "c:6aa1c0967108c2", "kind": "c", "ru": "+5% Скорость передвижения", "origin": "auto"}
+{"id": "c:6b5e94649918b4", "kind": "c", "ru": "Скорость атаки: 2.4", "origin": "auto"}
+{"id": "c:6bbb0c892c1f11", "kind": "c", "ru": "Урон при атаке: 4", "origin": "auto"}
+{"id": "c:6c0d49c34d69cc", "kind": "c", "ru": "+15 Урон при атаке", "origin": "auto"}
+{"id": "c:6c32cce3592e2b", "kind": "c", "ru": "Урон при атаке: 9.6", "origin": "auto"}
+{"id": "c:6c4a369bdcc617", "kind": "c", "ru": "Урон при атаке: 3", "origin": "auto"}
+{"id": "c:6c8ffab970ab60", "kind": "c", "ru": "-95% Урон при атаке", "origin": "auto"}
+{"id": "c:6ce51dcd1a11c1", "kind": "c", "ru": "+10 Броня", "origin": "auto"}
+{"id": "c:6dc612b1b00c86", "kind": "c", "ru": "Урон при атаке: 12", "origin": "auto"}
+{"id": "c:713824b7ef1bd4", "kind": "c", "ru": "Урон при атаке: 8", "origin": "auto"}
+{"id": "c:71debdd5b97300", "kind": "c", "ru": "Скорость атаки: 2", "origin": "auto"}
+{"id": "c:71fd6bc4f2df1d", "kind": "c", "ru": "Урон при атаке: 11.4", "origin": "auto"}
+{"id": "c:72cb86b658d0cc", "kind": "c", "ru": "+0.075 Скорость передвижения", "origin": "auto"}
+{"id": "c:736dc8ec750478", "kind": "c", "ru": "+20% Максимальное здоровье", "origin": "auto"}
+{"id": "c:73d6ca513b8bf2", "kind": "c", "ru": "Скорость атаки: 1.1", "origin": "auto"}
+{"id": "c:75ae497b5aaebb", "kind": "c", "ru": "+6 Максимальное здоровье", "origin": "auto"}
+{"id": "c:75ff4af4cc9601", "kind": "c", "ru": "-0.04 Скорость передвижения", "origin": "auto"}
+{"id": "c:76170fb59bac97", "kind": "c", "ru": "+0.007 Скорость передвижения", "origin": "auto"}
+{"id": "c:7825447a900d57", "kind": "c", "ru": "-0.1 Скорость передвижения", "origin": "auto"}
+{"id": "c:78984aecbe7e05", "kind": "c", "ru": "+25% Броня", "origin": "auto"}
+{"id": "c:78a3e551311dd7", "kind": "c", "ru": "+75% Сопротивление к отбрасыванию", "origin": "auto"}
+{"id": "c:78cdc6e76f46cf", "kind": "c", "ru": "-8 Максимальное здоровье", "origin": "auto"}
+{"id": "c:7950e020d4f493", "kind": "c", "ru": "+0.5 Сопротивление к отбрасыванию", "origin": "auto"}
+{"id": "c:7961ecbac3d44f", "kind": "c", "ru": "+15% Максимальное здоровье", "origin": "auto"}
+{"id": "c:7abac37a111827", "kind": "c", "ru": "+60% Скорость атаки", "origin": "auto"}
+{"id": "c:7b8bc3e9e6df6c", "kind": "c", "ru": "+4% Урон при атаке", "origin": "auto"}
+{"id": "c:7c601ad19cad9f", "kind": "c", "ru": "Неразрушимый", "origin": "auto"}
+{"id": "c:7dc221d1a3e8f1", "kind": "c", "ru": "+0.02 Скорость передвижения", "origin": "auto"}
+{"id": "c:7e0391a0f9dbe1", "kind": "c", "ru": "Скорость атаки: 2.2", "origin": "auto"}
+{"id": "c:7fa5b197a27018", "kind": "c", "ru": "+0.04 Скорость передвижения", "origin": "auto"}
+{"id": "c:7febb58e9596c7", "kind": "c", "ru": "+0.021 Скорость передвижения", "origin": "auto"}
+{"id": "c:83698a8ccd39aa", "kind": "c", "ru": "Урон при атаке: 2", "origin": "auto"}
+{"id": "c:836c2dc2cbf4c5", "kind": "c", "ru": "Когда в ведущей руке:", "origin": "auto"}
+{"id": "c:845af2ed5b7a67", "kind": "c", "ru": "+4 Урон при атаке", "origin": "auto"}
+{"id": "c:8465787b0fb38e", "kind": "c", "ru": "Урон при атаке: 11.8", "origin": "auto"}
+{"id": "c:847314ef17add0", "kind": "c", "ru": "Сопротивление к отбрасыванию: 50%", "origin": "auto"}
+{"id": "c:8529c4029a0211", "kind": "c", "ru": "Когда надето:", "origin": "auto"}
+{"id": "c:85a4f744d11660", "kind": "c", "ru": "-35 Урон при атаке", "origin": "auto"}
+{"id": "c:871f2bbba406c2", "kind": "c", "ru": "-2 Максимальное здоровье", "origin": "auto"}
+{"id": "c:879ee950efd129", "kind": "c", "ru": "-15% Скорость", "origin": "auto"}
+{"id": "c:87eb23d72b6b7e", "kind": "c", "ru": "-5% Максимальное здоровье", "origin": "auto"}
+{"id": "c:8aa1a3cb5885d0", "kind": "c", "ru": "Твёрдость брони: 2", "origin": "auto"}
+{"id": "c:8c6690dc33794f", "kind": "c", "ru": "Урон при атаке: 9.2", "origin": "auto"}
+{"id": "c:8ca7d57beebd9e", "kind": "c", "ru": "Урон при атаке: 14", "origin": "auto"}
+{"id": "c:8da254b78b1a26", "kind": "c", "ru": "-40% Твёрдость брони", "origin": "auto"}
+{"id": "c:8e565f48d768ee", "kind": "c", "ru": "+0.01 Скорость передвижения", "origin": "auto"}
+{"id": "c:8e5830d87111c0", "kind": "c", "ru": "Броня: 3", "origin": "auto"}
+{"id": "c:91be3c453def4a", "kind": "c", "ru": "Броня: 2", "origin": "auto"}
+{"id": "c:970cf11e6fc0e4", "kind": "c", "ru": "-20% Урон при атаке", "origin": "auto"}
+{"id": "c:972767e94d0f04", "kind": "c", "ru": "+10% Урон при атаке", "origin": "auto"}
+{"id": "c:974d0d18730336", "kind": "c", "ru": "Урон при атаке: 5", "origin": "auto"}
+{"id": "c:9d67dbb7cd0c35", "kind": "c", "ru": "+8 Броня", "origin": "auto"}
+{"id": "c:9e23612d7b1c4a", "kind": "c", "ru": "Скорость атаки: 0.4", "origin": "auto"}
+{"id": "c:9f1fc6edbabdd8", "kind": "c", "ru": "-0.03 Скорость передвижения", "origin": "auto"}
+{"id": "c:9f676da94099ac", "kind": "c", "ru": "-40% Максимальное здоровье", "origin": "auto"}
+{"id": "c:9f71e1ac5a31b2", "kind": "c", "ru": "+15% Урон при атаке", "origin": "auto"}
+{"id": "c:a10f6ada1743e0", "kind": "c", "ru": "+20% Сопротивление к отбрасыванию", "origin": "auto"}
+{"id": "c:a23045f77f770c", "kind": "c", "ru": "Урон при атаке: 7", "origin": "auto"}
+{"id": "c:a3bfbc35986685", "kind": "c", "ru": "+0.1 Сила прыжка", "origin": "auto"}
+{"id": "c:a3d6fe5c970bc0", "kind": "c", "ru": "+1 Обаяние", "origin": "auto"}
+{"id": "c:a3fd9c53daf7c1", "kind": "c", "ru": "-5% Урон при атаке", "origin": "auto"}
+{"id": "c:a4ed2956145b0c", "kind": "c", "ru": "+6 Твёрдость брони", "origin": "auto"}
+{"id": "c:a55a85513d6318", "kind": "c", "ru": "+3 Урон при атаке", "origin": "auto"}
+{"id": "c:a589f37099bc4d", "kind": "c", "ru": "+14 Броня", "origin": "auto"}
+{"id": "c:a5a8651e945132", "kind": "c", "ru": "+8% Скорость передвижения", "origin": "auto"}
+{"id": "c:a67ee2a1c7de7d", "kind": "c", "ru": "-30% Скорость передвижения", "origin": "auto"}
+{"id": "c:a6be1326793f90", "kind": "c", "ru": "+5 Твёрдость брони", "origin": "auto"}
+{"id": "c:a6cdb35ebd000c", "kind": "c", "ru": "Урон при атаке: 11", "origin": "auto"}
+{"id": "c:a6e6ae8fb0436f", "kind": "c", "ru": "+4% Максимальное здоровье", "origin": "auto"}
+{"id": "c:a78d322dacc6a7", "kind": "c", "ru": "Урон при атаке: 7.2", "origin": "auto"}
+{"id": "c:a7f713c2fd90e1", "kind": "c", "ru": "-50% Скорость атаки", "origin": "auto"}
+{"id": "c:a82496026fad44", "kind": "c", "ru": "+0.07 Скорость передвижения", "origin": "auto"}
+{"id": "c:a85b41bc5c4f9b", "kind": "c", "ru": "+15% Скорость передвижения", "origin": "auto"}
+{"id": "c:a92b17da572457", "kind": "c", "ru": "-35% Урон при атаке", "origin": "auto"}
+{"id": "c:a9e9b5406a7dc1", "kind": "c", "ru": "+2 Твёрдость брони", "origin": "auto"}
+{"id": "c:aa61404e32c8b0", "kind": "c", "ru": "-2 Урон при атаке", "origin": "auto"}
+{"id": "c:ab1c46ba0974fe", "kind": "c", "ru": "+5 Урон при атаке", "origin": "auto"}
+{"id": "c:ac55beca4cd363", "kind": "c", "ru": "-15% Максимальное здоровье", "origin": "auto"}
+{"id": "c:ac6d167b22f223", "kind": "c", "ru": "+10% Максимальное здоровье", "origin": "auto"}
+{"id": "c:ad3c42effd0c37", "kind": "c", "ru": "-90% Скорость атаки", "origin": "auto"}
+{"id": "c:ae6eb2a05131d0", "kind": "c", "ru": "+25% Заряд от урона", "origin": "auto"}
+{"id": "c:ae740aa4e4fa2b", "kind": "c", "ru": "-3 Максимальное здоровье", "origin": "auto"}
+{"id": "c:af71713a406216", "kind": "c", "ru": "Скорость атаки: 4.5", "origin": "auto"}
+{"id": "c:b1f136de9fb83d", "kind": "c", "ru": "+9 Урон при атаке", "origin": "auto"}
+{"id": "c:b308fd0c8ca9fd", "kind": "c", "ru": "+16% Скорость атаки", "origin": "auto"}
+{"id": "c:b32f1d32deddbd", "kind": "c", "ru": "+2 Максимальное здоровье", "origin": "auto"}
+{"id": "c:b37eb993b920e2", "kind": "c", "ru": "Урон при атаке: 10.2", "origin": "auto"}
+{"id": "c:b53bc3d474f8b0", "kind": "c", "ru": "+4% Скорость передвижения", "origin": "auto"}
+{"id": "c:b5dad69f77fca3", "kind": "c", "ru": "+4% Сопротивление к отбрасыванию", "origin": "auto"}
+{"id": "c:b6bd6220608f65", "kind": "c", "ru": "-80% Максимальное здоровье", "origin": "auto"}
+{"id": "c:b78e4e934bb71a", "kind": "c", "ru": "+2% Урон при атаке", "origin": "auto"}
+{"id": "c:b79ff832940845", "kind": "c", "ru": "Урон при атаке: 19", "origin": "auto"}
+{"id": "c:b7f040047ab3dd", "kind": "c", "ru": "Скорость атаки: 1.3", "origin": "auto"}
+{"id": "c:b84ae45775500b", "kind": "c", "ru": "Скорость атаки: 0.45", "origin": "auto"}
+{"id": "c:b84e0e2deee6cb", "kind": "c", "ru": "Мифический", "origin": "auto"}
+{"id": "c:b8d11738a4c866", "kind": "c", "ru": "+20% Урон при атаке", "origin": "auto"}
+{"id": "c:ba4b354ab3f81f", "kind": "c", "ru": "Урон при атаке: 18", "origin": "auto"}
+{"id": "c:bbf78eccf54ca0", "kind": "c", "ru": "Урон при атаке: 15", "origin": "auto"}
+{"id": "c:bd2172d1691bcb", "kind": "c", "ru": "Скорость атаки: 1.5", "origin": "auto"}
+{"id": "c:bdaec14b7df50e", "kind": "c", "ru": "Урон при атаке: 27", "origin": "auto"}
+{"id": "c:bf55dece9e577c", "kind": "c", "ru": "+60% Максимальное здоровье", "origin": "auto"}
+{"id": "c:c03a4893c6e82d", "kind": "c", "ru": "Когда в ведущей руке:", "origin": "auto"}
+{"id": "c:c0538ee11d839f", "kind": "c", "ru": "Урон при атаке: 9.8", "origin": "auto"}
+{"id": "c:c2407ed73f9e8c", "kind": "c", "ru": "+11 Урон при атаке", "origin": "auto"}
+{"id": "c:c39065c5890072", "kind": "c", "ru": "+16 Максимальное здоровье", "origin": "auto"}
+{"id": "c:c3fe358d1d9113", "kind": "c", "ru": "+6% Скорость передвижения", "origin": "auto"}
+{"id": "c:c52244d42f79be", "kind": "c", "ru": "+15% Сопротивление к отбрасыванию", "origin": "auto"}
+{"id": "c:c6dd1bce47dca4", "kind": "c", "ru": "+2 Броня", "origin": "auto"}
+{"id": "c:c8026d1d1fced7", "kind": "c", "ru": "+0.1 Скорость передвижения", "origin": "auto"}
+{"id": "c:c9387b74c2449c", "kind": "c", "ru": "Урон при атаке: 26", "origin": "auto"}
+{"id": "c:c98b781433a341", "kind": "c", "ru": "+4% Отбрасывание при атаке", "origin": "auto"}
+{"id": "c:c98bb4b21dec64", "kind": "c", "ru": "Урон умений: 150", "origin": "auto"}
+{"id": "c:ca3e831f3321f3", "kind": "c", "ru": "-5 Урон при атаке", "origin": "auto"}
+{"id": "c:cdde674fe55722", "kind": "c", "ru": "+5% Скорость атаки", "origin": "auto"}
+{"id": "c:ce44794ce1e47d", "kind": "c", "ru": "-10% Скорость передвижения", "origin": "auto"}
+{"id": "c:cf557d025a9de6", "kind": "c", "ru": "-3 Урон при атаке", "origin": "auto"}
+{"id": "c:cf629d7d8cdee3", "kind": "c", "ru": "+4 Максимальное здоровье", "origin": "auto"}
+{"id": "c:d0067269297f5f", "kind": "c", "ru": "Урон при атаке: 10.6", "origin": "auto"}
+{"id": "c:d016d752cf857f", "kind": "c", "ru": "-30% Максимальное здоровье", "origin": "auto"}
+{"id": "c:d06dacc075ab9f", "kind": "c", "ru": "-0.05 Скорость передвижения", "origin": "auto"}
+{"id": "c:d099eb4c6f2166", "kind": "c", "ru": "+0.15 Скорость атаки", "origin": "auto"}
+{"id": "c:d14cdcfbddd218", "kind": "c", "ru": "Урон при атаке: 7.8", "origin": "auto"}
+{"id": "c:d1e24479f23311", "kind": "c", "ru": "-25% Урон при атаке", "origin": "auto"}
+{"id": "c:d3cc6509b5a043", "kind": "c", "ru": "Урон в дальнем бою: 20", "origin": "auto"}
+{"id": "c:d3cd1026fb529e", "kind": "c", "ru": "+3 Твёрдость брони", "origin": "auto"}
+{"id": "c:d5899c6ce4b470", "kind": "c", "ru": "+8% Скорость атаки", "origin": "auto"}
+{"id": "c:d644ff069dc6ca", "kind": "c", "ru": "+5% Урон при атаке", "origin": "auto"}
+{"id": "c:d65daf68701b33", "kind": "c", "ru": "-4 Максимальное здоровье", "origin": "auto"}
+{"id": "c:d79bb21bf09739", "kind": "c", "ru": "+7% Твёрдость брони", "origin": "auto"}
+{"id": "c:d8d57f0eb1879a", "kind": "c", "ru": "+18% Скорость передвижения", "origin": "auto"}
+{"id": "c:d90acc1ae6c563", "kind": "c", "ru": "Когда надето на ноги:", "origin": "auto"}
+{"id": "c:d9446b95e7da36", "kind": "c", "ru": "+15% Скорость атаки", "origin": "auto"}
+{"id": "c:d9b2ac01eecdef", "kind": "c", "ru": "+25% Твёрдость брони", "origin": "auto"}
+{"id": "c:d9ebd6de0bc428", "kind": "c", "ru": "Урон умений: 100", "origin": "auto"}
+{"id": "c:d9f13828c3f2eb", "kind": "c", "ru": "Скорость атаки: 0.9", "origin": "auto"}
+{"id": "c:da5bf2e9e8773f", "kind": "c", "ru": "+8 Максимальное здоровье", "origin": "auto"}
+{"id": "c:dbe2524b5694a5", "kind": "c", "ru": "Урон при атаке: 34", "origin": "auto"}
+{"id": "c:dd7c4e12ef4a84", "kind": "c", "ru": "+0.08 Скорость передвижения", "origin": "auto"}
+{"id": "c:dddf687fa36ce8", "kind": "c", "ru": "+10% Скорость атаки", "origin": "auto"}
+{"id": "c:e0f9ed8d56a0de", "kind": "c", "ru": "Скорость атаки: 1.6", "origin": "auto"}
+{"id": "c:e15cbe6969bd3a", "kind": "c", "ru": "+0.1 Скорость атаки", "origin": "auto"}
+{"id": "c:e194490f2091a5", "kind": "c", "ru": "-60% Максимальное здоровье", "origin": "auto"}
+{"id": "c:e2e7827b50f098", "kind": "c", "ru": "+10% Скорость передвижения", "origin": "auto"}
+{"id": "c:e30d6d1c62ba80", "kind": "c", "ru": "-6 Максимальное здоровье", "origin": "auto"}
+{"id": "c:e3f3691507d048", "kind": "c", "ru": "-60% Скорость передвижения", "origin": "auto"}
+{"id": "c:e5556710ceddd9", "kind": "c", "ru": "+1.2 Скорость атаки", "origin": "auto"}
+{"id": "c:e7531ff75d10e2", "kind": "c", "ru": "+1 Урон при атаке", "origin": "auto"}
+{"id": "c:e9b4ce5b457c4a", "kind": "c", "ru": "-0.025 Скорость передвижения", "origin": "auto"}
+{"id": "c:ea320a6167f35a", "kind": "c", "ru": "Урон при атаке: 1", "origin": "auto"}
+{"id": "c:ea3b36dc870807", "kind": "c", "ru": "+12% Броня", "origin": "auto"}
+{"id": "c:ea46856f396d79", "kind": "c", "ru": "-0.6 Скорость атаки", "origin": "auto"}
+{"id": "c:eb6ff81028975c", "kind": "c", "ru": "+8% Максимальное здоровье", "origin": "auto"}
+{"id": "c:ec6d5d5c25096c", "kind": "c", "ru": "+5 Броня", "origin": "auto"}
+{"id": "c:ecc7d505d5318d", "kind": "c", "ru": "Сопротивление к отбрасыванию: 0.3", "origin": "auto"}
+{"id": "c:edaf585b5b3317", "kind": "c", "ru": "+40 Максимальное здоровье", "origin": "auto"}
+{"id": "c:efb87c0bdcc313", "kind": "c", "ru": "-5% Скорость атаки", "origin": "auto"}
+{"id": "c:f053993a89881f", "kind": "c", "ru": "+6% Скорость атаки", "origin": "auto"}
+{"id": "c:f0e494b8832d81", "kind": "c", "ru": "Когда надето:", "origin": "auto"}
+{"id": "c:f1467bac9d1302", "kind": "c", "ru": "+4% Твёрдость брони", "origin": "auto"}
+{"id": "c:f1496a4521ade0", "kind": "c", "ru": "Урон при атаке: 9", "origin": "auto"}
+{"id": "c:f17567bb3e5af3", "kind": "c", "ru": "+0.014 Скорость передвижения", "origin": "auto"}
+{"id": "c:f22a89a555845d", "kind": "c", "ru": "+50% Скорость атаки", "origin": "auto"}
+{"id": "c:f2bd641a84d341", "kind": "c", "ru": "Когда надето на голову:", "origin": "auto"}
+{"id": "c:f47f152d09369a", "kind": "c", "ru": "Урон умений: 24", "origin": "auto"}
+{"id": "c:f542f7e934ae9f", "kind": "c", "ru": "+2% Скорость атаки", "origin": "auto"}
+{"id": "c:f74c5d40a6068b", "kind": "c", "ru": "Урон при атаке: 7.4", "origin": "auto"}
+{"id": "c:f75ff77d358aa3", "kind": "c", "ru": "-25% Время перезарядки", "origin": "auto"}
+{"id": "c:f8e0556f464f90", "kind": "c", "ru": "-0.7 Скорость передвижения", "origin": "auto"}
+{"id": "c:faab2536a52986", "kind": "c", "ru": "+5% Максимальное здоровье", "origin": "auto"}
+{"id": "c:faf2ee88ba0e5e", "kind": "c", "ru": "Диковина", "origin": "auto"}
+{"id": "c:fd5d4d97076a84", "kind": "c", "ru": "-10% Урон при атаке", "origin": "auto"}
+{"id": "c:fd639c248764ba", "kind": "c", "ru": "-15% Урон при атаке", "origin": "auto"}
+{"id": "c:fe7436cc9ca0c6", "kind": "c", "ru": "-10 Максимальное здоровье", "origin": "auto"}
+{"id": "c:feb02b81d53f42", "kind": "c", "ru": "+8 Урон при атаке", "origin": "auto"}
+{"id": "plain:9540415f4454b5", "kind": "plain", "ru": "Очки купола: 5000", "origin": "auto"}
+{"id": "plain:c448d32048412f", "kind": "plain", "ru": "Уровень гравировки: 1", "origin": "auto"}

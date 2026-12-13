@@ -1,0 +1,2990 @@
+{
+ "admin_ahdul": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/admin/admin_ahdul/admin_ahdul.xcf",
+  "png": "assets/minecraft/textures/holotext/admin_ahdul.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:2b0b86e1dcc76f",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "admin_aphelion": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/admin/admin_aphelion/admin_aphelion.xcf",
+  "png": "assets/minecraft/textures/holotext/admin_aphelion.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:ddb526008db314",
+  "colours": [
+   "#fe0216",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "admin_contact": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/admin/admin_contact/admin_contact.xcf",
+  "png": "assets/minecraft/textures/holotext/admin_contact.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:f06f6d92efe89c",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "admin_departure": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/admin/admin_departure/admin_departure.xcf",
+  "png": "assets/minecraft/textures/holotext/admin_departure.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:b8755c577770d4",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff"
+  ]
+ },
+ "admin_propaganda": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/admin/admin_propaganda/admin_propaganda.xcf",
+  "png": "assets/minecraft/textures/holotext/admin_propaganda.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:7762eb44b83f4d",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "admin_security": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/admin/admin_security/admin_security.xcf",
+  "png": "assets/minecraft/textures/holotext/admin_security.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:a6d822e859d9b3",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "admin_squire": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/admin/admin_squire/admin_squire.xcf",
+  "png": "assets/minecraft/textures/holotext/admin_squire.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:223eccdf508c96",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "aphelion_anyr": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_anyr/aphelion_anyr.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_anyr.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:f6ec79d2c265c2",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "aphelion_command": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_command/aphelion_command.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_command.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:f9eb3de1ea51e6",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "aphelion_comms": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_comms/aphelion_comms.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_comms.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:fca3fc92469550",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "aphelion_emperor": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_emperor/aphelion_emperor.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_emperor.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:3f6ddc0e0db235",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "aphelion_energy": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_energy/aphelion_energy.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_energy.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:0339c50deaa149",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff"
+  ]
+ },
+ "aphelion_factory": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_factory/aphelion_factory.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_factory.png",
+  "font": "Impact Condensed",
+  "box": [
+   3,
+   0,
+   188,
+   189
+  ],
+  "status": "same",
+  "id": "plain:828194983fb623",
+  "colours": [
+   "#ff0000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "aphelion_hangar": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_hangar/aphelion_hangar.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_hangar.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:3906c5ce332d44",
+  "colours": [
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#00d7d7",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#00d7d7",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#00d7d7",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "aphelion_kid": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_kid/aphelion_kid.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_kid.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:030594d4d0a015",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "aphelion_pipe": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_pipe/aphelion_pipe.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_pipe.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:73a91a4db354d1",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff"
+  ]
+ },
+ "aphelion_reactor": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_reactor/aphelion_reactor.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_reactor.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:3eb7d9fdbd238b",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "aphelion_research": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_research/aphelion_research.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_research.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:9c1ba8c138afde",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "aphelion_sci": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_sci/aphelion_sci.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_sci.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:e507cb53674b50",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "aphelion_security": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_security/aphelion_security.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_security.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:c64f1d2f287f80",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "aphelion_throne": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_throne/aphelion_throne.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_throne.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:74af1367c7d06f",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "aphelion_veilstone": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_veilstone/aphelion_veilstone.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_veilstone.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:466f39c9954665",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "aphelion_yav": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/aphelion/aphelion_yav/aphelion_yav.xcf",
+  "png": "assets/minecraft/textures/holotext/aphelion_yav.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:7126c6b22eba1e",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "avsal_avsys": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_avsys/avsal_avsys.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_avsys.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:7e73d61f5e972f",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "avsal_comms": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_comms/avsal_comms.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_comms.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:a8dd85aab44cf8",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "avsal_domepolitic": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_domepolitic/avsal_domepolitic.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_domepolitic.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:d3bccbdf42a583",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff"
+  ]
+ },
+ "avsal_door": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_door/avsal_door.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_door.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:77a7c00c48b57d",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "avsal_emergency": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_emergency/avsal_emergency.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_emergency.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:335066ec9117e0",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "avsal_emperors": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_emperors/avsal_emperors.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_emperors.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:625901db2d968c",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "avsal_energy": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_energy/avsal_energy.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_energy.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:fe9b325b0922ad",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "avsal_memo": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_memo/avsal_memo.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_memo.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:842ea466b01017",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "avsal_mythbreaker1": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_mythbreaker1/avsal_mythbreaker1.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_mythbreaker1.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:09b658c490ce4b",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "avsal_mythbreaker2": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_mythbreaker2/avsal_mythbreaker2.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_mythbreaker2.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:8cf94a74db13c5",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "avsal_status": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/avsal/avsal_status/avsal_status.xcf",
+  "png": "assets/minecraft/textures/holotext/avsal_status.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:21e65f56703025",
+  "colours": [
+   "#fe0216",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#00b2ff",
+   "#fe0216"
+  ]
+ },
+ "depot_building": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/depot/depot_building/depot_building.xcf",
+  "png": "assets/minecraft/textures/holotext/depot_building.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:d880507384b221",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "depot_expedition": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/depot/depot_expedition/depot_expedition.xcf",
+  "png": "assets/minecraft/textures/holotext/depot_expedition.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:e5ab0db47e7125",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "depot_life": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/depot/depot_life/depot_life.xcf",
+  "png": "assets/minecraft/textures/holotext/depot_life.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:d07ff334b1081e",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "depot_pilot": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/depot/depot_pilot/depot_pilot.xcf",
+  "png": "assets/minecraft/textures/holotext/depot_pilot.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:823203a14178c6",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "depot_shipping": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/depot/depot_shipping/depot_shipping.xcf",
+  "png": "assets/minecraft/textures/holotext/depot_shipping.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:09aaf36124a46f",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "depot_transfer": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/depot/depot_transfer/depot_transfer.xcf",
+  "png": "assets/minecraft/textures/holotext/depot_transfer.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:22cc9305532769",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff"
+  ]
+ },
+ "exodus_concern": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_concern/exodus_concern.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_concern.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   180,
+   191
+  ],
+  "status": "same",
+  "id": "plain:fbc5959dc0ea7a",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "exodus_crucible": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_crucible/exodus_crucible.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_crucible.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   180,
+   191
+  ],
+  "status": "same",
+  "id": "plain:18eec4eb3a0b37",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "exodus_departure": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_departure/exodus_departure.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_departure.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   180,
+   191
+  ],
+  "status": "same",
+  "id": "plain:a3e4d9990f2e32",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "exodus_horse": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_horse/exodus_horse.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_horse.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   187,
+   191
+  ],
+  "status": "same",
+  "id": "plain:a1a0c8a2c9f5d9",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "exodus_meeting": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_meeting/exodus_meeting.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_meeting.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   191
+  ],
+  "status": "same",
+  "id": "plain:cd6caa6ceba4e9",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fe0216",
+   "#00b2ff",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff"
+  ]
+ },
+ "exodus_office": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_office/exodus_office.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_office.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   187,
+   191
+  ],
+  "status": "same",
+  "id": "plain:0417591a219e8d",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "exodus_risk": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_risk/exodus_risk.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_risk.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   180,
+   191
+  ],
+  "status": "same",
+  "id": "plain:0f05cb5306afc0",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "exodus_rune": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_rune/exodus_rune.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_rune.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   180,
+   191
+  ],
+  "status": "skip"
+ },
+ "exodus_status": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_status/exodus_status.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_status.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   180,
+   191
+  ],
+  "status": "same",
+  "id": "plain:2d912e0a2efe67",
+  "colours": [
+   "#fe0216",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff"
+  ]
+ },
+ "exodus_tank": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_tank/exodus_tank.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_tank.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   180,
+   191
+  ],
+  "status": "same",
+  "id": "plain:796a2212e56947",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "exodus_whining": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/exodus/exodus_whining/exodus_whining.xcf",
+  "png": "assets/minecraft/textures/holotext/exodus_whining.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   180,
+   191
+  ],
+  "status": "same",
+  "id": "plain:b989e7b1c58a31",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "eye_dive1": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_dive1/eye_dive1.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_dive1.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "patched",
+  "id": "plain:237756abf2d7a8",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#ffffff",
+   "#0098ff",
+   "#ffffff"
+  ]
+ },
+ "eye_dive2": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_dive2/eye_dive2.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_dive2.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:5cee406f1a1897",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#ffffff",
+   "#0098ff",
+   "#ffffff",
+   "#0098ff",
+   "#ffffff"
+  ]
+ },
+ "eye_dive3": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_dive3/eye_dive3.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_dive3.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:6f000657d48166",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#ffffff",
+   "#0098ff",
+   "#ffffff",
+   "#0098ff",
+   "#ffffff",
+   "#0098ff",
+   "#ffffff",
+   "#0098ff",
+   "#ffffff"
+  ]
+ },
+ "eye_dive4": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_dive4/eye_dive4.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_dive4.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:325b1e49edeaca",
+  "colours": [
+   "#fe0216",
+   "#019afb",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#019afb",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff"
+  ]
+ },
+ "eye_emergency": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_emergency/eye_emergency.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_emergency.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:49f387fa548b2c",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "eye_log1": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log1/eye_log1.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log1.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "typed",
+  "id": "plain:20f5d4213dac11",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#ffffff"
+  ]
+ },
+ "eye_log10": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log10/eye_log10.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log10.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:adb14a18a58adf",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "eye_log2": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log2/eye_log2.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log2.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:49fe631c82234b",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "eye_log3": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log3/eye_log3.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log3.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:1c9db96e228155",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "eye_log4": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log4/eye_log4.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log4.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:8d98d69fa9ecd4",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "eye_log5": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log5/eye_log5.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log5.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "patched",
+  "id": "plain:12715780c8fab9",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "eye_log6": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log6/eye_log6.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log6.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:a8b533d56e4be9",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "eye_log7": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log7/eye_log7.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log7.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:edd05dc8903234",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "eye_log8": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log8/eye_log8.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log8.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "patched",
+  "id": "plain:a20f03eca3976c",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "eye_log9": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/eye/eye_log9/eye_log9.xcf",
+  "png": "assets/minecraft/textures/holotext/eye_log9.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   190
+  ],
+  "status": "same",
+  "id": "plain:47c9319a355b0b",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "final_core_apotheosis": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/final_core/final_core_apotheosis/final_core_apotheosis.xcf",
+  "png": "assets/minecraft/textures/holotext/final_core_apotheosis.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:564e5d992f16e6",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "final_core_khive": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/final_core/final_core_khive/final_core_khive.xcf",
+  "png": "assets/minecraft/textures/holotext/final_core_khive.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:b8157f02b47b71",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "final_core_locations": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/final_core/final_core_locations/final_core_locations.xcf",
+  "png": "assets/minecraft/textures/holotext/final_core_locations.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:6fdb886b81ae11",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "final_core_mythbreaker": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/final_core/final_core_mythbreaker/final_core_mythbreaker.xcf",
+  "png": "assets/minecraft/textures/holotext/final_core_mythbreaker.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:a005762c15a726",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "final_core_outside": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/final_core/final_core_outside/final_core_outside.xcf",
+  "png": "assets/minecraft/textures/holotext/final_core_outside.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:f05c4f1f124f16",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff"
+  ]
+ },
+ "final_core_veilstone": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/final_core/final_core_veilstone/final_core_veilstone.xcf",
+  "png": "assets/minecraft/textures/holotext/final_core_veilstone.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:06f0eedfc33e37",
+  "colours": [
+   "#fe0216",
+   "#06d6d7",
+   "#ffffff",
+   "#06d6d7",
+   "#ffffff",
+   "#06d6d7",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#06d6d7",
+   "#ffffff",
+   "#06d6d7",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#06d6d7",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "gm_apotheosis": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/gm/gm_apotheosis/gm_apotheosis.xcf",
+  "png": "assets/minecraft/textures/holotext/gm_apotheosis.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:cbb26181aae142",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "gm_desire": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/gm/gm_desire/gm_desire.xcf",
+  "png": "assets/minecraft/textures/holotext/gm_desire.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:3cdf86037b9196",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "gm_domination": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/gm/gm_domination/gm_domination.xcf",
+  "png": "assets/minecraft/textures/holotext/gm_domination.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:4417e93a17729e",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "gm_dragons": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/gm/gm_dragons/gm_dragons.xcf",
+  "png": "assets/minecraft/textures/holotext/gm_dragons.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:6c4674ffe71c20",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "gm_homunculus": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/gm/gm_homunculus/gm_homunculus.xcf",
+  "png": "assets/minecraft/textures/holotext/gm_homunculus.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "typed",
+  "id": "plain:7e1005d0613e71",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "gm_infusion": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/gm/gm_infusion/gm_infusion.xcf",
+  "png": "assets/minecraft/textures/holotext/gm_infusion.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:0a1c6e7b1e646b",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "gm_status": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/gm/gm_status/gm_status.xcf",
+  "png": "assets/minecraft/textures/holotext/gm_status.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:e85153eabf6bad",
+  "colours": [
+   "#fe0216",
+   "#0098ff",
+   "#ffffff",
+   "#0098ff",
+   "#ffffff",
+   "#0098ff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "holotext_corrupted": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/holotext_corrupted/holotext_corrupted.xcf",
+  "png": "assets/minecraft/textures/holotext/holotext_corrupted.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:d27568eb433ccc",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "holotext_template": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/holotext_template/holotext_template.xcf",
+  "png": "assets/minecraft/textures/holotext/holotext_template.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "skip"
+ },
+ "inscription_conflict": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/inscription/inscription_conflict/inscription_conflict.xcf",
+  "png": "assets/minecraft/textures/holotext/inscription_conflict.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:ddeb3605a9b985",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "inscription_coolant": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/inscription/inscription_coolant/inscription_coolant.xcf",
+  "png": "assets/minecraft/textures/holotext/inscription_coolant.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:36c00bd3466ad1",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "inscription_eye": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/inscription/inscription_eye/inscription_eye.xcf",
+  "png": "assets/minecraft/textures/holotext/inscription_eye.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:cae30069474b3a",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff",
+   "#f8f900",
+   "#ffffff"
+  ]
+ },
+ "inscription_factory": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/inscription/inscription_factory/inscription_factory.xcf",
+  "png": "assets/minecraft/textures/holotext/inscription_factory.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:907a250a794556",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "inscription_infrastructure": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/inscription/inscription_infrastructure/inscription_infrastructure.xcf",
+  "png": "assets/minecraft/textures/holotext/inscription_infrastructure.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   2,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:a666607e222a3c",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "inscription_storage": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/inscription/inscription_storage/inscription_storage.xcf",
+  "png": "assets/minecraft/textures/holotext/inscription_storage.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:8ac7756b5b557a",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_aphelion": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_aphelion/repo_aphelion.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_aphelion.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:de71cb41c45b40",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_aphelionpart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_aphelionpart/repo_aphelionpart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_aphelionpart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:c92c597a7a4a78",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_avsal": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_avsal/repo_avsal.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_avsal.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:7d46b396ddb2c8",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_avsalpart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_avsalpart/repo_avsalpart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_avsalpart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:b37ecdba380a11",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_azimuth": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_azimuth/repo_azimuth.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_azimuth.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:33e9fcff447974",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_azimuthpart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_azimuthpart/repo_azimuthpart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_azimuthpart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:1e8ea015b495e2",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_core": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_core/repo_core.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_core.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:3fc5bfec09371d",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_corepart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_corepart/repo_corepart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_corepart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:737ca4f93346a8",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_depot": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_depot/repo_depot.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_depot.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:3ef7175b7cf458",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_depotpart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_depotpart/repo_depotpart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_depotpart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:2371717b95d34f",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_exodus": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_exodus/repo_exodus.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_exodus.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:dfd42eb8ea6546",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_exoduspart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_exoduspart/repo_exoduspart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_exoduspart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:8503ca87c0a236",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_halls": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_halls/repo_halls.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_halls.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:32e4d8074172aa",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_hallspart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_hallspart/repo_hallspart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_hallspart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:d7f57be0a09e76",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_inscription": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_inscription/repo_inscription.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_inscription.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:2fccf07fbff027",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "repo_inscriptionpart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_inscriptionpart/repo_inscriptionpart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_inscriptionpart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:b1a431f34a9f30",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_ring": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_ring/repo_ring.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_ring.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:0db12d91252c0f",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_ringpart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_ringpart/repo_ringpart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_ringpart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:82b62a667ae32c",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_salmevir": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_salmevir/repo_salmevir.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_salmevir.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:ef9b9eca73dc04",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_salmevirpart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_salmevirpart/repo_salmevirpart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_salmevirpart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:9fee6b4bef9ccf",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_stasis": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_stasis/repo_stasis.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_stasis.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:68211c4335d3e8",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "repo_stasispart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_stasispart/repo_stasispart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_stasispart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:b930a3894c3f49",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_yav": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_yav/repo_yav.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_yav.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:197ba2fc1d217b",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "repo_yavpart": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/repo/repo_yavpart/repo_yavpart.xcf",
+  "png": "assets/minecraft/textures/holotext/repo_yavpart.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:41d9cd7010d440",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "ring_adapt": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/ring/ring_adapt/ring_adapt.xcf",
+  "png": "assets/minecraft/textures/holotext/ring_adapt.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:d94a0db6ab24a5",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "ring_context": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/ring/ring_context/ring_context.xcf",
+  "png": "assets/minecraft/textures/holotext/ring_context.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:b3b77defb9262c",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "ring_core": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/ring/ring_core/ring_core.xcf",
+  "png": "assets/minecraft/textures/holotext/ring_core.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:4736aa5782167b",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fe0216"
+  ]
+ },
+ "ring_fabrication": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/ring/ring_fabrication/ring_fabrication.xcf",
+  "png": "assets/minecraft/textures/holotext/ring_fabrication.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:bf99e4c99b704c",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "ring_hydro": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/ring/ring_hydro/ring_hydro.xcf",
+  "png": "assets/minecraft/textures/holotext/ring_hydro.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:434fea0189bea5",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "ring_kitchen": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/ring/ring_kitchen/ring_kitchen.xcf",
+  "png": "assets/minecraft/textures/holotext/ring_kitchen.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:98dcc60149584f",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "ring_puzzle": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/ring/ring_puzzle/ring_puzzle.xcf",
+  "png": "assets/minecraft/textures/holotext/ring_puzzle.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:64b1ae91b3c142",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fe0216"
+  ]
+ },
+ "ring_test": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/ring/ring_test/ring_test.xcf",
+  "png": "assets/minecraft/textures/holotext/ring_test.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:0d6b9160d33e4f",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "salmevir_drone": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/salmevir/salmevir_drone/salmevir_drone.xcf",
+  "png": "assets/minecraft/textures/holotext/salmevir_drone.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:483cce4540478a",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "salmevir_fragment": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/salmevir/salmevir_fragment/salmevir_fragment.xcf",
+  "png": "assets/minecraft/textures/holotext/salmevir_fragment.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:0e14450825a73e",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000"
+  ]
+ },
+ "salmevir_pearl": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/salmevir/salmevir_pearl/salmevir_pearl.xcf",
+  "png": "assets/minecraft/textures/holotext/salmevir_pearl.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:ee9c65848d7af1",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "salmevir_sample": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/salmevir/salmevir_sample/salmevir_sample.xcf",
+  "png": "assets/minecraft/textures/holotext/salmevir_sample.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:3421584f45167a",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "salmevir_stasis": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/salmevir/salmevir_stasis/salmevir_stasis.xcf",
+  "png": "assets/minecraft/textures/holotext/salmevir_stasis.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:4530932bab7c44",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "salmevir_watcher": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/salmevir/salmevir_watcher/salmevir_watcher.xcf",
+  "png": "assets/minecraft/textures/holotext/salmevir_watcher.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:49ad196968c272",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "salmevir_wings": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/salmevir/salmevir_wings/salmevir_wings.xcf",
+  "png": "assets/minecraft/textures/holotext/salmevir_wings.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:d30a76b77d486a",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "stasis_directive": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/stasis/stasis_directive/stasis_directive.xcf",
+  "png": "assets/minecraft/textures/holotext/stasis_directive.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "typed",
+  "id": "plain:80fd7286309c09",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900"
+  ]
+ },
+ "stasis_emergency": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/stasis/stasis_emergency/stasis_emergency.xcf",
+  "png": "assets/minecraft/textures/holotext/stasis_emergency.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:896a33f7e1a1a7",
+  "colours": [
+   "#fe0216",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#00b2ff",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "stasis_first": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/stasis/stasis_first/stasis_first.xcf",
+  "png": "assets/minecraft/textures/holotext/stasis_first.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   187,
+   193
+  ],
+  "status": "no_wiki",
+  "id": "plain:80fd7286309c09",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#f8f900"
+  ]
+ },
+ "stasis_info": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/stasis/stasis_info/stasis_info.xcf",
+  "png": "assets/minecraft/textures/holotext/stasis_info.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:2901cd4f37e131",
+  "colours": [
+   "#fe0216",
+   "#fff000",
+   "#00b2ff",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "stasis_seal": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/stasis/stasis_seal/stasis_seal.xcf",
+  "png": "assets/minecraft/textures/holotext/stasis_seal.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:7480fe798cf01b",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "stasis_smoke": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/stasis/stasis_smoke/stasis_smoke.xcf",
+  "png": "assets/minecraft/textures/holotext/stasis_smoke.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:989bf6a831106d",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "test": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/test/test.xcf",
+  "png": "assets/minecraft/textures/holotext/test.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "skip"
+ },
+ "yav_crawl": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_crawl/yav_crawl.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_crawl.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:41d9ce791749c4",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "yav_creation": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_creation/yav_creation.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_creation.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "patched",
+  "id": "plain:460c55db92807d",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "yav_eye": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_eye/yav_eye.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_eye.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:ad68f264616d61",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "yav_gate": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_gate/yav_gate.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_gate.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:f0e6ef96db3015",
+  "colours": [
+   "#fe0216",
+   "#ffffff",
+   "#fff000",
+   "#ffffff"
+  ]
+ },
+ "yav_hole": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_hole/yav_hole.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_hole.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "typed",
+  "id": "plain:bb4d291ebc2147",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "yav_hope": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_hope/yav_hope.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_hope.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:4a8fe984375e32",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "yav_hubris": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_hubris/yav_hubris.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_hubris.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:0a55cc55a0d6e2",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "yav_pipes": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_pipes/yav_pipes.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_pipes.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:d61853b0f635ce",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "yav_seal": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_seal/yav_seal.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_seal.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:5a0d1c97ce6efe",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "yav_swallow": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_swallow/yav_swallow.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_swallow.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:f187b488c9d6f6",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ },
+ "yav_tear": {
+  "xcf": "assets/minecraft/optifine/cit/holotext/yav/yav_tear/yav_tear.xcf",
+  "png": "assets/minecraft/textures/holotext/yav_tear.png",
+  "font": "Minecraft",
+  "box": [
+   3,
+   0,
+   188,
+   193
+  ],
+  "status": "same",
+  "id": "plain:f22443e9e0922e",
+  "colours": [
+   "#fe0216",
+   "#ffffff"
+  ]
+ }
+}
