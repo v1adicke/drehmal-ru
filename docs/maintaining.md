@@ -45,8 +45,13 @@ Engines walk the map's NBT (regions, entities, `level.dat`, player files), the d
 3. `uv run drl fingerprint --write-expected` writes `l10n/expected.json` for this translation.
 4. `uv run pytest`; bump `version` in `pyproject.toml`; write `docs/releases/v<version>.md` (Russian).
 5. `uv run drl release-assets --tag v<version>-rc.N` builds `dist/` for a pre-release: the wheel, `install.sh`, `install.ps1` and `drehmal-ru.cmd` with that tag, this version and the wheel's sha256, and `SHA256SUMS`. Without `--tag` the scripts point at `v<version>`. The wheel is the same in both: what the pre-release tested is what the release ships.
-6. Commit, tag `v<version>`, push the branch and the tag. Push only `main` and the tag.
-7. Pre-release first: `gh release create v<version>-rc.N dist/* --prerelease --notes-file docs/releases/v<version>.md`, run the `e2e` workflow with that tag, and the one-liner in a clean folder. Then `uv run drl release-assets` again and the release: `gh release create v<version> dist/* --notes-file docs/releases/v<version>.md`.
+6. Commit and push `main`. Tag the commit `v<version>-rc.N` and push that tag alone (`git push origin refs/tags/v<version>-rc.N`; never `--all` or `--mirror`). Publish the pre-release: `gh release create v<version>-rc.N dist/* --prerelease --verify-tag --notes-file docs/releases/v<version>.md`.
+7. Test the pre-release:
+   - `gh workflow run e2e.yml -f tag=v<version>-rc.N`. On three systems the `player` jobs take a game folder from the official modpack, run the published line (`--new-save --mods --low-disk --verify`), run it again (0 changes), then go through a changed translation and back to `l10n/expected.json`; the `maintainer` jobs run the whole pipeline from a clean checkout.
+   - The one-liner here, with an empty home folder: `curl -LsSf https://github.com/v1adicke/drehmal-ru/releases/download/v<version>-rc.N/install.sh | env -i HOME=<empty folder> PATH=/usr/bin:/bin LANG=C.UTF-8 sh -s -- --game-dir <game folder> --new-save --verify --yes`, then again with `--save "Drehmal APOTHEOSIS RU"`: 0 changes. Use the pre-release's own address: `releases/latest` skips pre-releases.
+   - Someone opens the world in the game, from an instance imported from the official modpack.
+   A fix means a new pre-release, `rc.N+1`, from the fixed commit.
+8. Release from the commit of the last pre-release: `uv run drl release-assets` (the scripts now point at `v<version>`; the wheel in `SHA256SUMS` must equal the pre-release's), `git tag v<version> <that commit>`, push that tag alone, `gh release create v<version> dist/* --verify-tag --latest --notes-file docs/releases/v<version>.md`. Then check that `releases/latest/download/install.sh` is the new one, run the one-liner from the README once more and the `e2e` workflow with `v<version>`.
 
 The one-liner always fetches `install.sh`/`install.ps1` of the latest release, which hold that release's version and wheel hash; the wheel holds the translation, so a player's second run is the update.
 
