@@ -1,0 +1,8 @@
+# Credits
+
+- **Drehmal: APOTHEOSIS** — the map, its story, text, assets and names are the work of [Drehmal Team](https://www.drehmal.net/). This translation is unofficial: the team did not make, review or endorse it. It is free and will stay free; the team's terms ask for credit to the creators and no monetization.
+- **Drehmal Wiki** ([wiki.drehmal.cyou](https://wiki.drehmal.cyou/), [source](https://github.com/drehmal/wiki)) — book and holotext transcriptions were checked against it.
+- **Minecraft** is a trademark of Mojang Studios. The tool reads the vanilla 1.20.1 client jar (fonts, English names) from Mojang's own servers on the player's machine; nothing from it is in this repository. Not affiliated with Mojang or Microsoft.
+- **Mods** of the official Drehmal installer, downloaded from Modrinth by the player's launcher or with `--mods`: Fabric API, Sodium, Sodium Extra, Indium, Iris, Lithium, Starlight, C2ME, FerriteCore, ModernFix, Memory Leak Fix, LazyDFU, Entity Culling, Enhanced Block Entities, Cull Leaves, Continuity, CIT Resewn, Animatica, Entity Texture Features, Entity Model Features, FabricSkyboxes, LambDynamicLights, Dynamic FPS, WI Zoom, Disable Custom Worlds Advice — each by its authors, under its own licence.
+- **Tools**: [uv](https://github.com/astral-sh/uv) (Astral) installs Python and the tool; [Pillow](https://python-pillow.org/) draws the holotext panels; [truststore](https://github.com/sethmlarson/truststore) uses the system's certificates.
+- **Translation**: made with language models — Claude (Anthropic) translated, GPT (OpenAI) reviewed — following the project's glossary and style guide; play-tested and maintained by v1adicke.
