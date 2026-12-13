@@ -51,8 +51,9 @@ main() {
     else shasum -a 256 "$1" | cut -d' ' -f1; fi
   }
 
-  fetch() {  # url dest sha256; the part file is this process's own (two runs may share the cache)
+  fetch() {  # url dest sha256 what; the part file is this process's own (two runs may share the cache)
     if [ -f "$2" ] && [ "$(sha256 "$2")" = "$3" ]; then return 0; fi
+    say "Скачиваю $4"
     mkdir -p "$(dirname "$2")"
     curl -LfsS --retry 3 -o "$2.$$.part" "$1" || { rm -f "$2.$$.part"; die "не удалось скачать $1"; }
     [ "$(sha256 "$2.$$.part")" = "$3" ] || { rm -f "$2.$$.part"; die "файл $1 не совпадает с ожидаемым (sha256)"; }
@@ -64,9 +65,8 @@ main() {
   UV_DIR="$DATA/uv/$UV_VERSION"
   UV="$UV_DIR/uv"
   if [ ! -x "$UV" ]; then
-    say "Скачиваю uv $UV_VERSION"
     ARCHIVE="$CACHE/uv-$UV_VERSION-$UV_TARGET.$$.tar.gz"
-    fetch "https://github.com/astral-sh/uv/releases/download/$UV_VERSION/uv-$UV_TARGET.tar.gz" "$ARCHIVE" "$UV_SHA256"
+    fetch "https://github.com/astral-sh/uv/releases/download/$UV_VERSION/uv-$UV_TARGET.tar.gz" "$ARCHIVE" "$UV_SHA256" "uv $UV_VERSION"
     # unpacked aside: the folder appears only once it is complete
     PART="$UV_DIR.$$.part"
     rm -rf "$PART"
@@ -82,10 +82,9 @@ main() {
   fi
 
   WHEEL="$CACHE/wheels/$WHEEL_SHA256/drehmal_ru-$VERSION-py3-none-any.whl"  # by hash: release candidates share a version
-  say "Скачиваю drehmal-ru $VERSION"
   # DREHMAL_RU_WHEEL_URL: another address of the same wheel (a mirror, file:// for a rehearsal); the hash still applies
   fetch "${DREHMAL_RU_WHEEL_URL:-https://github.com/$REPO/releases/download/$TAG/drehmal_ru-$VERSION-py3-none-any.whl}" \
-    "$WHEEL" "$WHEEL_SHA256"
+    "$WHEEL" "$WHEEL_SHA256" "drehmal-ru $VERSION"
 
   export UV_PYTHON_INSTALL_DIR="$DATA/python"
   export UV_TOOL_DIR="$DATA/tools"

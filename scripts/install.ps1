@@ -24,8 +24,9 @@ $UvVersion = '0.12.23'
 
 function Msg([string]$Text) { [regex]::Unescape($Text) }
 
-function Get-Checked([string]$Url, [string]$Dest, [string]$Sha256) {
+function Get-Checked([string]$Url, [string]$Dest, [string]$Sha256, [string]$What) {
     if ((Test-Path $Dest) -and ((Get-FileHash $Dest -Algorithm SHA256).Hash -eq $Sha256.ToUpper())) { return }
+    Write-Host ((Msg '\u0421\u043a\u0430\u0447\u0438\u0432\u0430\u044e {0}') -f $What)
     New-Item -ItemType Directory -Force -Path (Split-Path $Dest) | Out-Null
     $part = "$Dest.$PID.part"  # this process's own: two runs may share the cache
     for ($i = 1; $i -le 3; $i++) {
@@ -65,9 +66,8 @@ try {
     $UvDir = Join-Path $Data "uv\$UvVersion"
     $Uv = Join-Path $UvDir 'uv.exe'
     if (-not (Test-Path $Uv)) {
-        Write-Host ((Msg '\u0421\u043a\u0430\u0447\u0438\u0432\u0430\u044e uv {0}') -f $UvVersion)
         $archive = Join-Path $Cache "uv-$UvVersion-$UvTarget.$PID.zip"
-        Get-Checked "https://github.com/astral-sh/uv/releases/download/$UvVersion/uv-$UvTarget.zip" $archive $UvSha256
+        Get-Checked "https://github.com/astral-sh/uv/releases/download/$UvVersion/uv-$UvTarget.zip" $archive $UvSha256 "uv $UvVersion"
         $part = "$UvDir.$PID.part"
         if (Test-Path $part) { Remove-Item -Recurse -Force $part }
         Expand-Archive -Force -Path $archive -DestinationPath $part
@@ -87,8 +87,7 @@ try {
     # the hash still applies
     $WheelUrl = if ($env:DREHMAL_RU_WHEEL_URL) { $env:DREHMAL_RU_WHEEL_URL } else {
         "https://github.com/$Repo/releases/download/$Tag/drehmal_ru-$Version-py3-none-any.whl" }
-    Write-Host ((Msg '\u0421\u043a\u0430\u0447\u0438\u0432\u0430\u044e drehmal-ru {0}') -f $Version)
-    Get-Checked $WheelUrl $Wheel $WheelSha256
+    Get-Checked $WheelUrl $Wheel $WheelSha256 "drehmal-ru $Version"
 
     $extra = @()
     if ($env:DREHMAL_RU_ARGS) {
