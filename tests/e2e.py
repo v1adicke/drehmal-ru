@@ -78,10 +78,12 @@ def bumped_l10n(dest, game):
     paths.configure(PACK_ZIP=pack)
     shutil.copytree(os.path.join(ROOT, "l10n"), dest)
 
-    def bump(v):
+    from drl.rewrite import has_letters
+
+    def bump(v):  # a text without letters ("№ 2") stays: saves keep such a sign line as it is
         if isinstance(v, list):
             return [bump(x) if x is not None else None for x in v]
-        return v + "ъ" if v.strip() else v
+        return v + "ъ" if has_letters(v) else v
     for path in glob.glob(os.path.join(dest, "tm", "*.jsonl")) + [os.path.join(dest, "overrides.jsonl")]:
         T.write_jsonl(path, [dict(r, ru=bump(r["ru"])) if r.get("ru") is not None else r for r in T.read_jsonl(path)])
     A.record_ledger(T.load_tm(dest), os.path.join(dest, "ledger.jsonl"))
