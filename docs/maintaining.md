@@ -34,7 +34,7 @@ Engines walk the map's NBT (regions, entities, `level.dat`, player files), the d
 ## Translating and fixing
 
 - `drl export A|B [--only groups] [--near N]` writes batches to `work/batches/<wave>/`; a translator follows `prompts/translate.md` and runs `drl import`. `drl review` has GPT review answered batches (`*.review.md`), `drl review --todo` adds term checks (`*.todo.md`); fixes follow `prompts/fix_review.md`. `drl auto` translates formulaic stat lines by rule. `drl status` shows coverage.
-- A wrong line reported by a player: `drl find "<Russian fragment>"` gives its id (and the English, when `work/units.jsonl` is there); `drl fix <id> "<new Russian>" --note "<why>"` records an override after checking markers, length and terms; given the English itself, it lists the unit in `keep.jsonl` instead.
+- A wrong line reported by a player: `drl find "<Russian fragment>"` gives its id (and the English, when `work/units.jsonl` is there); `drl fix <id> "<new Russian>" --note "<why>"` records an override after checking markers, length and terms; given the English itself, it lists the unit in `keep.jsonl` instead. A sign line once shipped without letters ("№ 2") stays as it is: saves read such a line as locked, so `drl release-check` refuses a change to it.
 - `drl build ru` writes `build/ru` (the world delta, datapacks, `Drehmal-RU.zip`); `drl check ru` runs the acceptance checks (untranslated English, glossary, logic, fit on signs and pages, integrity; `--only server` boots a local server with Java, `--accept-eula` once).
 - Your own save: `drl apply --save <save>` with the world closed (`--dry-run` first), or `drl install` for a Prism-style launcher instance.
 

@@ -184,3 +184,11 @@ def test_open_world_is_refused(tmp_path):
         holder.kill()
         holder.wait()
     A.check_closed(str(tmp_path))
+
+
+def test_a_sign_line_shipped_without_letters_must_stay():
+    tm = {"sign:a": {"id": "sign:a", "kind": "sign", "ru": ["", "уголок", "№ 2", ""]},
+          "sign:b": {"id": "sign:b", "kind": "sign", "ru": ["", "угол", "номер 2", ""]}}
+    ledger = [{"id": "sign:a", "kind": "sign", "shipped": ["", "уголок общения", "№ 2", ""]},
+              {"id": "sign:b", "kind": "sign", "shipped": ["", "угол", "№ 2", ""]}]
+    assert A.locked_line_changes(tm, ledger) == ["sign:b"]

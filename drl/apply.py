@@ -73,6 +73,21 @@ def record_ledger(tm, path=None):
     return len(new)
 
 
+def locked_line_changes(tm, ledger):
+    """Sign ids whose current rendering changes a line that a shipped rendering had without letters
+    ("№ 2"): a save holding that rendering reads such a line as locked, so no update can change it
+    there, and the sign would no longer be recognised afterwards."""
+    cur = {i: shipped(e) for i, e in tm.items() if e["kind"] == "sign"}
+    out = set()
+    for r in ledger:
+        v, c = r["shipped"], cur.get(r["id"])
+        if r["kind"] != "sign" or not isinstance(v, list) or not isinstance(c, list) or len(v) != len(c):
+            continue
+        if any(x is not None and x.strip() and not has_letters(x) and c[k] != x for k, x in enumerate(v)):
+            out.add(r["id"])
+    return sorted(out)
+
+
 class Index:
     """Reverse index of every rendering the saves may hold (built once, shared by workers)."""
 

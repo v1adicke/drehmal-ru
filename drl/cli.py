@@ -347,6 +347,10 @@ def release_problems():
         probs.append(f"{os.path.relpath(path, paths.ROOT)}: {len(same)} rows render the unit's own English "
                      f"(e.g. {same[0]}): list such units in l10n/keep.jsonl (drl fix <id> '<the English>') "
                      f"and drop the rows")
+    locked = A.locked_line_changes(tm, A.load_ledger())
+    if locked:
+        probs.append(f"{len(locked)} signs change a line shipped without letters (e.g. {locked[0]}): saves read "
+                     f"such a line as locked and keep it; leave that line as it was shipped")
     kept_shipped = sorted({r["id"] for r in A.load_ledger()} & set(T.load_keep()))
     if kept_shipped:
         probs.append(f"{len(kept_shipped)} kept units were shipped in Russian before (e.g. {kept_shipped[0]}): "
