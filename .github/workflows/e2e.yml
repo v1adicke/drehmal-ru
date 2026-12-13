@@ -1,0 +1,83 @@
+name: e2e
+
+# What a player does, on the three systems, with the real map: the official modpack, the published
+# install line, a fingerprint compared with l10n/expected.json. And the maintainer pipeline from a
+# clean checkout. Manual: each job downloads the official map (about 4 GB).
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to test (its install scripts and wheel), e.g. v1.0.0-rc.1"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  player:
+    name: player (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 150
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag }}
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.23"
+      - run: uv python install 3.14 && uv sync --locked
+      - name: game folder from the official modpack (spaces and Cyrillic in its name)
+        run: |
+          GAME="$RUNNER_TEMP/Игра с Drehmal"
+          uv run python tests/e2e.py modpack "$GAME"
+          echo "GAME=$GAME" >> "$GITHUB_ENV"
+      - name: install line, unattended (Linux, macOS)
+        if: runner.os != 'Windows'
+        run: >
+          curl -LsSf "https://github.com/${{ github.repository }}/releases/download/${{ inputs.tag }}/install.sh"
+          | sh -s -- --game-dir "$GAME" --new-save --mods --low-disk --verify --yes
+      - name: install line, unattended (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $env:DREHMAL_RU_ARGS = "--game-dir `"$env:GAME`" --new-save --mods --low-disk --verify --yes"
+          irm "https://github.com/${{ github.repository }}/releases/download/${{ inputs.tag }}/install.ps1" | iex
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+      - name: second run, modified translation, original again
+        run: uv run python tests/e2e.py rerun "$GAME" "${{ inputs.tag }}"
+
+  maintainer:
+    name: maintainer (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.23"
+      - run: uv python install 3.14
+      - run: uv sync --locked
+      - run: uv run drl fetch
+      - run: uv run drl unpack
+      - run: uv run drl extract
+      - name: the regenerated index equals the committed one
+        run: git diff --exit-code -- l10n/index
+      - run: uv run pytest -q

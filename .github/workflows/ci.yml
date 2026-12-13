@@ -1,0 +1,47 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: tests (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # tags: the ledger is compared with the previous release
+      - uses: actions/setup-java@v4  # a JDK for the session.lock interop test
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.23"
+      - run: uv python install 3.14
+      - run: uv sync --locked
+      - run: uv run pytest -q
+
+  encoding:
+    name: tests with EncodingWarning as an error
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.23"
+      - run: uv python install 3.14
+      - run: uv sync --locked
+      - run: uv run pytest -q -W error::EncodingWarning
+        env:
+          PYTHONWARNDEFAULTENCODING: "1"
