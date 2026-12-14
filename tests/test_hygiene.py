@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ME = os.path.relpath(os.path.abspath(__file__), ROOT).replace(os.sep, "/")
 
 ABS_PATH = re.compile(r"""(?:^|[\s"'`(=])/(?:home|data|Users)/|[A-Za-z]:\\Users\\""", re.M)
-EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+EMAIL = re.compile(r"[\w.+-]+@(?:[\w-]+\.)+[A-Za-z]{2,}\b")  # a domain ends in letters: action@v10.4.2 is no address
 EMAIL_OK = re.compile(r"(@users\.noreply\.github\.com|@example\.(?:com|org))$")
 INTERNAL = re.compile(r"docs/(?:internal|plans/|plan\.md|brief\.md|playtest\.md|open_issues\.md|sources\.md)"
                       r"|release-(?:plan|brief)|\brecon/|side-session-notes")
@@ -119,3 +119,8 @@ def test_no_english_source_in_translation_rows():
     names = {f for f, _l, _d in VERSIONS}
     for f in ("l10n/holotext_src.json", "l10n/glossary_vanilla.json"):
         assert f not in names
+
+
+def test_the_address_pattern():
+    assert EMAIL.search("write to player.one@mail.ru today")
+    assert not EMAIL.search("uses: astral-sh/setup-uv@v10.4.2")
