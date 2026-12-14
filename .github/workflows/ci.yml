@@ -16,14 +16,14 @@ jobs:
         os: [ubuntu-latest, windows-latest, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0  # tags: the ledger is compared with the previous release
-      - uses: actions/setup-java@v4  # a JDK for the session.lock interop test
+      - uses: actions/setup-java@v6  # a JDK for the session.lock interop test
         with:
           distribution: temurin
           java-version: "21"
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           version: "0.12.23"
       - run: uv python install 3.14
@@ -34,10 +34,10 @@ jobs:
     name: tests with EncodingWarning as an error
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           version: "0.12.23"
       - run: uv python install 3.14
